@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>verify</title></head>
+<body><div id="stage"></div>
+<script>
+window.__results = {};
+window.__slots = {};
+window.__ttPending = [];
+var seq = 0;
+window.addEventListener("message", function(e){
+  if (e.origin === "https://www.youtube.com") {
+    var d = null;
+    try { d = (typeof e.data === "string") ? JSON.parse(e.data) : e.data; } catch (err) { return; }
+    if (!d || !d.id) return;
+    var slot = window.__slots[d.id];
+    if (!slot) return;
+    if (d.event === "onError") {
+      var code = (typeof d.info === "number") ? d.info : (typeof d.data === "number") ? d.data : -1;
+      slot.done({ ok: false, error: code, via: "onError" });
+    } else if (d.event === "onReady") {
+      slot.ready = true;
+      if (slot.heard) slot.done({ ok: true, state: slot.state, via: "ready+info" });
+    } else if (d.event === "infoDelivery" && d.info) {
+      slot.heard = true;
+      if (typeof d.info.playerState === "number") slot.state = d.info.playerState;
+      if (slot.ready) slot.done({ ok: true, state: slot.state, via: "ready+info" });
+    }
+  } else if (e.origin === "https://www.tiktok.com") {
+    var td = e.data;
+    if (td && td["x-tiktok-player"]) {
+      var pend = window.__ttPending;
+      if (pend.length) { var s = pend.shift(); s.done({ ok: true, via: "tt:" + (td.type || "?") }); }
+    }
+  }
+});
+window.testYT = function(id){
+  return new Promise(function(resolve){
+    var pid = "v" + (++seq);
+    var slot = { ready: false, heard: false, state: null, finished: false,
+      done: function(r){
+        if (slot.finished) return; slot.finished = true;
+        window.__results["yt:" + id] = r;
+        setTimeout(function(){ var fr = document.getElementById(pid); if (fr && fr.parentNode) fr.parentNode.removeChild(fr); delete window.__slots[pid]; }, 300);
+        resolve(r);
+      } };
+    window.__slots[pid] = slot;
+    var f = document.createElement("iframe");
+    f.id = pid; f.width = 200; f.height = 120;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    var originParam = "";
+    if (/^https?:$/.test(window.location.protocol)) originParam = "&origin=" + encodeURIComponent(window.location.origin);
+    f.src = "https://www.youtube.com/embed/" + id + "?autoplay=0&playsinline=1&rel=0&enablejsapi=1&modestbranding=1" + originParam;
+    f.addEventListener("load", function(){
+      try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: pid, channel: "widget" }), "https://www.youtube.com"); } catch (e) {}
+    });
+    document.getElementById("stage").appendChild(f);
+    setTimeout(function(){ slot.done({ ok: false, error: "timeout", ready: slot.ready, heard: slot.heard, state: slot.state }); }, 14000);
+  });
+};
+window.testTT = function(id){
+  return new Promise(function(resolve){
+    var slot = { finished: false,
+      done: function(r){
+        if (slot.finished) return; slot.finished = true;
+        window.__results["tt:" + id] = r;
+        setTimeout(function(){ if (f.parentNode) f.parentNode.removeChild(f); var i = window.__ttPending.indexOf(slot); if (i >= 0) window.__ttPending.splice(i, 1); }, 300);
+        resolve(r);
+      } };
+    window.__ttPending.push(slot);
+    var f = document.createElement("iframe");
+    f.width = 200; f.height = 300;
+    f.src = "https://www.tiktok.com/embed/v2/" + id;
+    document.getElementById("stage").appendChild(f);
+    setTimeout(function(){ slot.done({ ok: false, error: "timeout" }); }, 14000);
+  });
+};
+</script></body></html>
