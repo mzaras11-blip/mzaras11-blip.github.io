@@ -15,14 +15,24 @@ window.addEventListener("message", function(e){
     if (!slot) return;
     if (d.event === "onError") {
       var code = (typeof d.info === "number") ? d.info : (typeof d.data === "number") ? d.data : -1;
+      if (slot.graceTimer) { clearTimeout(slot.graceTimer); slot.graceTimer = null; }
       slot.done({ ok: false, error: code, via: "onError" });
     } else if (d.event === "onReady") {
       slot.ready = true;
-      if (slot.heard) slot.done({ ok: true, state: slot.state, via: "ready+info" });
-    } else if (d.event === "infoDelivery" && d.info) {
-      slot.heard = true;
+      if (slot.heard && !slot.graceTimer) {
+        slot.graceTimer = setTimeout(function(){ slot.done({ ok: true, state: slot.state, via: "ready+delivery" }); }, 3500);
+      }
+    } else if ((d.event === "infoDelivery" || d.event === "initialDelivery") && d.info) {
       if (typeof d.info.playerState === "number") slot.state = d.info.playerState;
-      if (slot.ready) slot.done({ ok: true, state: slot.state, via: "ready+info" });
+      // A cued/playing state (5/3/2/1) on a delivery event means the
+      // video actually loaded in the player. playerState -1 with an
+      // empty title is the pre-error state of a blocked video.
+      if (slot.state !== null && slot.state >= 0) {
+        slot.heard = true;
+        if (slot.ready && !slot.graceTimer) {
+          slot.graceTimer = setTimeout(function(){ slot.done({ ok: true, state: slot.state, via: "ready+delivery" }); }, 3500);
+        }
+      }
     }
   } else if (e.origin === "https://www.tiktok.com") {
     var td = e.data;
@@ -35,7 +45,7 @@ window.addEventListener("message", function(e){
 window.testYT = function(id){
   return new Promise(function(resolve){
     var pid = "v" + (++seq);
-    var slot = { ready: false, heard: false, state: null, finished: false,
+    var slot = { ready: false, heard: false, state: null, finished: false, graceTimer: null,
       done: function(r){
         if (slot.finished) return; slot.finished = true;
         window.__results["yt:" + id] = r;
