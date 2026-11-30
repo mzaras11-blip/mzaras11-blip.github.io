@@ -11829,7 +11829,12 @@ const okHP = await shareInviteText(text);
 
 <script>
 /* ================================================================
-   PREVIEW ONLY — 1.2 mascot word-complete ZOOM wiring (v2).
+   PREVIEW ONLY — 1.2 mascot word-complete ZOOM wiring (v3).
+   v3 sizing (Michael: "letter sized small"): the overlay square is
+   drawn at 11.7% of screen height (was 54% in v2), so the mascot's
+   PEAK is ~11% of screen height — about one letter tile as it
+   appears on the board during the celebration slam. Clip, keying,
+   trigger timing, pulse and star bursts unchanged from v2.
    The zoom clip (mascot-zoom-cut.mp4, 4.0 s cut from the
    icon-anchored green-screen master) is chroma-keyed live on a
    480px offscreen canvas and drawn on a fixed overlay canvas
@@ -11887,7 +11892,7 @@ const okHP = await shareInviteText(text);
         d[i + 3] = Math.round(255 * a);
       }
       octx.putImageData(img, 0, 0);
-      var H = cv.height * 0.54;
+      var H = cv.height * 0.117;
       var fade = el > DUR - 320 ? Math.max(0, (DUR - el) / 320) : 1;
       var w2 = H, cx = cv.width / 2, base = cv.height * 0.66;
       ctx.clearRect(0, 0, cv.width, cv.height);
