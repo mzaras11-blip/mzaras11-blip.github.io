@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-30T19:06:23-05:00",
+  "updated": "2026-12-01T01:05:42-05:00",
   "items": [
+    {
+      "title": "Guide: The Final Flush walkthrough — Dr. Merle and Meet at Frank's Waffles",
+      "summary": "Push Square walks through this any-chapter Strangers & Freaks mission for Dr. Merle: scan a 'Stop! Don't Flush' poster (a guaranteed one sits by a bathroom east of Watson Bay), reply 'TRUTH' to the text, then meet at Frank's Waffles in Tequesta and follow Dr. Merle's shouted directions by van to a sewage plant. Sneak inside, work the console to open the floor and take the flush yourself — the reward is a permanent increase to your max stamina.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-the-final-flush-dr-merle-meet-at-franks-waffles-walkthrough",
+      "date": "2026-12-01",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: Join a Street Race with Yago in Salton",
+      "summary": "Push Square explains this Chapter 3 Strangers & Freaks mission, which unlocks during Dealer's Choice when Dre'Quan points out the street racers in Salton: talk to Santiago and pick the Shoreline race, and take the Chavos XS for the best shot at the $3,000 first-place payout via BuckMe. Finishing the race, win or lose, introduces Yago and opens up his questline.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough",
+      "date": "2026-11-30",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: The Unknown Stuntman walkthrough — Papa's Ocean Beach stunt",
+      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Papa: it starts with a flyer on the bulletin board in your Vice City apartment, which adds a marker in Ocean Beach. Fix the canister by the ramp, light the fuse on the motorcycle and watch Papa Audacity blow himself up, then give your details to the AudaCity Engineer to unlock the next mission in the questline.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-the-unknown-stuntman-papa-walkthrough",
+      "date": "2026-11-30",
+      "tag": "GUIDES"
+    },
     {
       "title": "Guide: take pure or cut drugs in Dealer's Choice?",
       "summary": "Push Square explains the Chapter 3 choice for Tyrone's job: taking the Pure Drugs is the safe pick — the deal goes smoothly and Dre'Quan sends $1,500 via BuckMe afterwards. Taking the Cut Drugs risks trouble when the buyers spot the lower quality: answering 'Take it or leave it' leads to a shootout and a police chase, while 'My bad, half price?' settles it without bloodshed. The choice does not change the story in any meaningful way.",
@@ -95,30 +119,6 @@
       "source": "Polygon",
       "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
       "date": "2026-11-28",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Did GTA VI live up to 13 years of hype? Polygon weighs the backlash",
-      "summary": "Polygon argues GTA VI did live up to its hype, pointing to a 99 Metacritic score and a true monoculture launch — and reading even the review bombing that dragged its user score to 5.7 as proof: the loud backlash, rather than indifference, shows the game landed exactly as big as the 13-year wait promised.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-launch-week-expectations/",
-      "date": "2026-11-28",
-      "tag": "NEWS"
-    },
-    {
-      "title": "A major GTA VI spoiler is spreading online — here's how to dodge it",
-      "summary": "TheGamer warns that a late-game reveal is being spammed across TikTok comments, subreddits and social replies while about half of players are still in the early chapters, and advises muting keywords and avoiding comment sections until you've finished the story. (The linked article names the spoiler.)",
-      "source": "TheGamer",
-      "url": "https://www.thegamer.com/gta-6-cameo-spoiler-online-warning/",
-      "date": "2026-11-28",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA VI's headphones were first planned for Vice City back in 2002",
-      "summary": "TweakTown reports former Rockstar tech lead Obbe Vermeij says a portable radio feature was planned for GTA: Vice City in 2002 — the team even made a pickup icon for it — but it was cut for a technical reason he no longer recalls; GTA VI finally ships the idea, letting players keep listening to radio and podcasts on foot through earbuds after stepping out of a car, though neither version lets you pick individual tracks.",
-      "source": "TweakTown",
-      "url": "https://www.tweaktown.com/news/114941/gta-6s-headphone-feature-was-originally-planned-for-gta-vice-city-back-in-2002-former-rockstar-developer-reveals/index.html",
-      "date": "2026-11-27",
       "tag": "NEWS"
     }
   ]
