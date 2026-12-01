@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-30T07:05:19-05:00",
+  "updated": "2026-11-30T19:06:23-05:00",
   "items": [
+    {
+      "title": "Guide: take pure or cut drugs in Dealer's Choice?",
+      "summary": "Push Square explains the Chapter 3 choice for Tyrone's job: taking the Pure Drugs is the safe pick — the deal goes smoothly and Dre'Quan sends $1,500 via BuckMe afterwards. Taking the Cut Drugs risks trouble when the buyers spot the lower quality: answering 'Take it or leave it' leads to a shootout and a police chase, while 'My bad, half price?' settles it without bloodshed. The choice does not change the story in any meaningful way.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-take-cut-or-pure-drugs-in-dealers-choice",
+      "date": "2026-11-30",
+      "tag": "GUIDES"
+    },
     {
       "title": "GTA VI's second patch is its biggest yet: update 1.003.000 brings 100+ fixes",
       "summary": "GameRant reports Rockstar released GTA VI version 1.003.000 (Title Update 930.087.001) on Nov. 30 for PS5 and Xbox Series X/S, rolling out over the course of the day at 1.178 GB on PS5 and 2.34 GB on Xbox — a far larger patch than Nov. 23's 1.002.002. Rockstar's notes fix a significant number of story-progress blockers across all chapters, stuck optional missions, the Chapter 3 'Missing Tourists' bug that stopped players switching between Jason and Lucia, crashes and black screens, stuck weather and a Chapter 2 bug that stopped time progressing, incorrect 'unable to autosave' warnings, and the Xbox issue that produced an incorrect framerate after resuming — plus fixes across partner and NPC behaviour, police and the Wanted system, stores and clothing, graphics, vehicle physics and the UI. Rockstar still has not commented on a PC or online release.",
@@ -112,14 +120,6 @@
       "url": "https://www.tweaktown.com/news/114941/gta-6s-headphone-feature-was-originally-planned-for-gta-vice-city-back-in-2002-former-rockstar-developer-reveals/index.html",
       "date": "2026-11-27",
       "tag": "NEWS"
-    },
-    {
-      "title": "Guide: complete the brainwashing Easter egg and the Russo bunkers",
-      "summary": "Polygon walks through the long 'Kill the President' Easter egg: start with José Bermúdez by the Joe Russo monument in Downtown Vice City, open the Sharktooth Island presidential bunker with code 010317 and its safe with 2975 to find Russo's 1922 pistol, then the Grassrivers bunker hatch with 085355, and work through the IAA black site's time-loop sequence (door code 090607) to finish with the Brainwasher 1922 pistol and the 'Brainwashed' tattoo design. (Spoilers.)",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-brainwashing-president-easter-egg-walkthrough/",
-      "date": "2026-11-27",
-      "tag": "GUIDES"
     }
   ]
 }
