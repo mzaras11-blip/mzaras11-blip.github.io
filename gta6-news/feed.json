@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-01T13:06:04-05:00",
+  "updated": "2026-12-01T19:06:30-05:00",
   "items": [
+    {
+      "title": "Guide: Bumper to Bumper walkthrough — Yago's street-racing mentorship",
+      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Yago, which Jason alone can start in Little Cuba a couple of in-game days after finishing Join a Street Race: talk to the clerk at Yago's restaurant to bring him out, take the car round the back to the mod shop and fit the Custom Street Racing Build plus the Nitrous Boost under Performance, then compete in the race that night, escape the police afterwards and drive back to the meetup in the Decor District to finish — the reward is $500.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-bumper-to-bumper-yago-mentor-yago-walkthrough",
+      "date": "2026-12-01",
+      "tag": "GUIDES"
+    },
     {
       "title": "Guide: Quit Your Job, Sell Your House walkthrough — Papa Audacity's helicopter stunt",
       "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Papa Audacity, which follows Trial by Tire and needs both Jason and Lucia: invite the other character on the way to the Peacock Bay marker, ride the lift to the roof, then steal a helicopter and fly to the stadium, climbing through the pink ring if the cutscene doesn't trigger. Jump out, glide down and open your parachute when prompted to land on the tennis court, then carry the injured Papa to a truck and drive him to the medical centre while escaping the police.",
       "source": "Push Square",
       "url": "https://www.pushsquare.com/guides/gta-6-quit-your-job-sell-your-house-papa-audacity-help-papa-audacity-walkthrough",
+      "date": "2026-12-01",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: Key Cloner explained — how to steal the best cars",
+      "summary": "Push Square explains the Key Cloner, a phone app for Jason and Lucia that you unlock in Chapter 3 when car dealer Randy first sends you to steal the Granforma Zorrusso: it clones a digital key so you can take high-end keyless cars — hold Up and scan with R1 to see whether a car needs it. Most of those cars also carry trackers: a standard tracker blocks you modifying the car until you register it, while an advanced tracker signals the police unless you keep your speed up, and the only way to remove a tracker is to register the vehicle with Randy or at a Pay 'N' Spray.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-key-cloner-explained-and-how-to-steal-the-best-cars",
       "date": "2026-12-01",
       "tag": "GUIDES"
     },
@@ -103,22 +119,6 @@
       "source": "Polygon",
       "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
       "date": "2026-11-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "What open-world games should learn from GTA VI — and what to leave behind",
-      "summary": "Polygon argues other open-world games should copy GTA VI's emergent, unscripted moments, the way the story opens Leonida slowly so each region lands, and NPCs who all react differently — 45 hours in, the writer still hadn't heard repeated dialogue or spotted an obvious clone — but leave behind realism that hinders fun, from weightier car handling and slow early chores to the locked 30fps, and the Ultimate Edition model, which walls off five stores and two side missions behind the $100 upgrade.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-lessons-for-open-world-games/",
-      "date": "2026-11-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Rockstar has barely discussed setting a GTA outside the US",
-      "summary": "TweakTown reports Rockstar North co-studio head Rob Nelson told Eurogamer that picking the location is the first decision on a new GTA, since it shapes the mechanics, characters and story — and that Florida was chosen quickly for GTA VI, from three major cities the team weighed, as the one it hadn't visited recently and a good place to reflect contemporary America. Asked why GTA and Red Dead keep returning to the US, Nelson said nowhere is more interesting, the country keeps changing and gives the team plenty to respond to, and Rockstar hasn't had 'a lot of conversations' about setting a game anywhere else — though he told The Guardian 'never say never,' with plenty still to do in America.",
-      "source": "TweakTown",
-      "url": "https://www.tweaktown.com/news/114955/a-gta-set-outside-the-us-looks-unlikely-as-rockstar-says-it-has-not-had-a-lot-of-conversations-about-it/index.html",
-      "date": "2026-11-28",
       "tag": "NEWS"
     }
   ]
