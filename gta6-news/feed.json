@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T01:05:45-05:00",
+  "updated": "2026-12-02T07:07:27-05:00",
   "items": [
+    {
+      "title": "GTA VI's console launch blamed for Steam's first-ever November revenue dip",
+      "summary": "TalkEsport reports Alinea Analytics estimates Steam made $1.59 billion in November 2026, down 2.7% on November 2025's $1.63 billion — the first November decline in Alinea's data. Analyst Rhys Elliott says GTA VI's console-only launch pulled a bunch of PC players who also own consoles, including many of Steam's biggest spenders, away from the store for the month. He calls the dip a blip: Steam has still grossed an estimated $19.86 billion this year, nearly matching its full 2025 total, and should more than make it up when GTA VI eventually reaches PC.",
+      "source": "TalkEsport",
+      "url": "https://www.talkesport.com/news/gaming/steam-november-2026-revenue-drop-gta-6-alinea/",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Take-Two's biggest GTA VI takedown yet wipes about 7,800 unofficial PC-port repos off GitHub",
+      "summary": "XDA Developers reports Take-Two has issued 11 DMCA notices that removed the unofficial GTA VI PC port VIctory and roughly 7,800 related GitHub repositories — more than double the 3,007 repositories pulled in the late-November sweep against Project Leonida. GitHub said it did not find sufficient information for a valid anti-circumvention claim but did find other valid copyright claims in the notice. Some port teams are disputing the takedowns, saying their repositories contain no proprietary Rockstar code, and many unofficial ports remain on GitHub.",
+      "source": "XDA Developers",
+      "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
     {
       "title": "Digital Foundry finds no GTA VI graphics downgrade after the first patch",
       "summary": "Push Square reports Digital Foundry tested GTA VI's launch build against its first post-launch patch on PS5 Pro, PS5 and Xbox Series X and found no graphical downgrade: shadows, ray-traced global illumination, image quality, textures, crowd density and performance were all unchanged. Digital Foundry puts the screenshots that sparked the claims down to the patch's weather fix — more varied, cloudier weather changes how the lighting looks — and notes that reloading a save can produce different weather even on the same game version.",
@@ -102,22 +118,6 @@
       "summary": "Push Square explains Leonida's fog of war: areas you haven't visited show as dark shading on the map, though you can still travel into them, and entering an area for the first time clears a chunk of the fog whether you arrive on foot, by car, by boat or by plane. Flying is fastest — there's an airstrip with a plane just east of Cottonmouth Lake, south of Hamlet, if you're still near Key Lento — but watch the fuel gauge (press Down to check it). Revealing the whole map unlocks The Goodtime State trophy.",
       "source": "Push Square",
       "url": "https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it",
-      "date": "2026-11-29",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA VI's album is the first game soundtrack ever to top the Billboard 200",
-      "summary": "Billboard announced on Sunday that Grand Theft Auto VI: The Album debuted at No. 1 on the Billboard 200 (chart dated Dec. 5) — the first video game soundtrack ever to top the chart, and the first even to reach its top 20. Per Luminate, it earned 165,000 equivalent album units in the US in the week ending Nov. 26: 85,000 album sales (57,000 of them vinyl, across 11 variants — the best vinyl week for a multi-artist soundtrack since electronic tracking began in 1991), 78,000 streaming-equivalent units from 80.79 million on-demand streams, and 2,000 track-equivalent units. It also debuted at No. 1 on the Top Album Sales and Top Streaming Albums charts; the previous best for a game soundtrack was BTS World at No. 26 in 2019, and Rolling Stone reported the same debut.",
-      "source": "Life News Agency",
-      "url": "https://lifenewsagency.com/gta-vi-soundtrack-becomes-first-game-album-to-debut-at-number-one-on-the-billboard-200/",
-      "date": "2026-11-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Guide: steal a passenger plane at Vice City airport for the Catch Me If You Can trophy",
-      "summary": "Push Square walks through the airport trophy at Vice City International Airport: head into the Central Terminal carrying only your sidearm, drop it in the corridor immediately before security — the one place you can — walk through the scanner, then check the departures board and pick a boarding flight with its jet bridge connected (their pick: the Driftair flight to Los Santos at gate E2). Sprint up the bridge and onto the plane, climb to the cockpit, taxi out and take off — the trophy pops once you've flown a few miles, and you can land or parachute out after. It isn't missable and can be done at almost any point in the campaign.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough",
       "date": "2026-11-29",
       "tag": "GUIDES"
     }
