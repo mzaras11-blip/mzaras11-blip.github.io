@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-01T19:06:30-05:00",
+  "updated": "2026-12-02T01:05:45-05:00",
   "items": [
+    {
+      "title": "Digital Foundry finds no GTA VI graphics downgrade after the first patch",
+      "summary": "Push Square reports Digital Foundry tested GTA VI's launch build against its first post-launch patch on PS5 Pro, PS5 and Xbox Series X and found no graphical downgrade: shadows, ray-traced global illumination, image quality, textures, crowd density and performance were all unchanged. Digital Foundry puts the screenshots that sparked the claims down to the patch's weather fix — more varied, cloudier weather changes how the lighting looks — and notes that reloading a save can produce different weather even on the same game version.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
     {
       "title": "Guide: Bumper to Bumper walkthrough — Yago's street-racing mentorship",
       "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Yago, which Jason alone can start in Little Cuba a couple of in-game days after finishing Join a Street Race: talk to the clerk at Yago's restaurant to bring him out, take the car round the back to the mod shop and fit the Custom Street Racing Build plus the Nitrous Boost under Performance, then compete in the race that night, escape the police afterwards and drive back to the meetup in the Decor District to finish — the reward is $500.",
@@ -8,6 +16,14 @@
       "url": "https://www.pushsquare.com/guides/gta-6-bumper-to-bumper-yago-mentor-yago-walkthrough",
       "date": "2026-12-01",
       "tag": "GUIDES"
+    },
+    {
+      "title": "A player has finished GTA VI's story without a single recorded kill",
+      "summary": "Polygon reports player Gabriel Harry has completed what appears to be the first fully nonlethal playthrough of GTA VI, finishing the story in about 45 hours with zero kills recorded in his stats. The Hitman fan relied on the game's built-in nonlethal systems — Focus highlighting yellow nonlethal target areas and white, yellow and red hit markers — plus disciplined saving and reloading, and found that scripted cutscene deaths don't count against the player, though a knocked-out enemy can still die, for example by drowning.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+      "date": "2026-12-01",
+      "tag": "NEWS"
     },
     {
       "title": "Guide: Quit Your Job, Sell Your House walkthrough — Papa Audacity's helicopter stunt",
@@ -104,22 +120,6 @@
       "url": "https://www.pushsquare.com/guides/gta-6-catch-me-if-you-can-trophy-walkthrough",
       "date": "2026-11-29",
       "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: every GTA VI achievement and trophy, and how to unlock them",
-      "summary": "TheGamer lists all 55 of GTA VI's achievements and trophies with the unlock requirement and a tip for each: the story trophies unlock on their own, 'A Long Road' needs full 100% completion, 'Actions Speak Louder' takes 500 Criminal Profile actions, 'The Shootist' needs gold medals in all 42 shooting-range challenges and 'Top Fun' a drone-race win at all 14 locations — and cheat codes switch achievements off for the session.",
-      "source": "TheGamer",
-      "url": "https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/",
-      "date": "2026-11-29",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "A lifelong GTA skeptic says GTA VI finally won him over",
-      "summary": "Polygon's Oli Welsh writes that he never liked GTA — 25 years of controller latency, fiddly controls and a cynical tone kept him away — but GTA VI changed his mind: the game is technically tighter, its world and interactions finally feel as solid and credible as they are detailed, and the storytelling takes a leap in maturity he links to Red Dead Redemption 2 and the series' first female lead, with the old cynicism burned off by Jason and Lucia's relationship — 'GTA 6's new feature is love' — leaving him to conclude the series was really role-playing games all along. The shooting still kind of sucks, he notes.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
-      "date": "2026-11-29",
-      "tag": "NEWS"
     }
   ]
 }
