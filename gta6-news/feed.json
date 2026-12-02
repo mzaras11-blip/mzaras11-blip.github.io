@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T07:07:27-05:00",
+  "updated": "2026-12-02T13:06:24-05:00",
   "items": [
+    {
+      "title": "Guide: Fresh Evidence puzzle solution — the mural and the hand-and-microphone toy",
+      "summary": "VGC explains the puzzle near the end of Fresh Evidence, in which Jason and Dre'Quan break into a mansion: in a circular room a large golden mural hides the entrance to the surveillance room, and a game of rock, paper, scissors decides who has to open it. Check the objects displayed around the mural and match the icon on the bottom of each one to the pattern in the wall — the next icon is a hand holding a microphone, which is on the blue toy in the middle of the far-right section of the display. Pick that object up and place it into the mural's empty slot to unlock the hidden entrance, then follow Dre'Quan into the surveillance room.",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
+      "date": "2026-12-02",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GTA VI is 2026's best-selling physical game in the US — despite being a code in a box",
+      "summary": "GameSpot reports Circana senior director Mat Piscatella posted on December 2 that, after its first week on the market, GTA VI is the biggest physical launch in the US in both units and dollars since 2023's The Legend of Zelda: Tears of the Kingdom, making it the best-selling physical game of 2026 so far. The boxed edition contains no disc at all — just a plastic box with a download code on a piece of paper — and GameSpot notes the sales achievement came despite protests over that format, which Take-Two CEO Strauss Zelnick has said the company is open-minded about.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
     {
       "title": "GTA VI's console launch blamed for Steam's first-ever November revenue dip",
       "summary": "TalkEsport reports Alinea Analytics estimates Steam made $1.59 billion in November 2026, down 2.7% on November 2025's $1.63 billion — the first November decline in Alinea's data. Analyst Rhys Elliott says GTA VI's console-only launch pulled a bunch of PC players who also own consoles, including many of Steam's biggest spenders, away from the store for the month. He calls the dip a blip: Steam has still grossed an estimated $19.86 billion this year, nearly matching its full 2025 total, and should more than make it up when GTA VI eventually reaches PC.",
@@ -104,22 +120,6 @@
       "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
       "date": "2026-11-30",
       "tag": "NEWS"
-    },
-    {
-      "title": "Guide: find all three valuables at Kingpin Bowling for the Let's Go Bowling trophy",
-      "summary": "Push Square's walkthrough covers the Kolt & Associates gang operation at Kingpin Bowling in Port Gellhorn, which unlocks in Chapter 2 just south of Moses: loot the Crowex Octane 'Orca luxury watch from a table in the south-eastern office, pick up the Gutterball Moreland 850 shotgun from the pool table on the eastern side, and open the locked safe in the Staff Only area — code 0300 — then escape to pop the trophy. The three valuables don't have to be collected in one visit.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-lets-go-bowling-trophy-walkthrough",
-      "date": "2026-11-29",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: how GTA VI's map fog works and the fastest way to clear it",
-      "summary": "Push Square explains Leonida's fog of war: areas you haven't visited show as dark shading on the map, though you can still travel into them, and entering an area for the first time clears a chunk of the fog whether you arrive on foot, by car, by boat or by plane. Flying is fastest — there's an airstrip with a plane just east of Cottonmouth Lake, south of Hamlet, if you're still near Key Lento — but watch the fuel gauge (press Down to check it). Revealing the whole map unlocks The Goodtime State trophy.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it",
-      "date": "2026-11-29",
-      "tag": "GUIDES"
     }
   ]
 }
