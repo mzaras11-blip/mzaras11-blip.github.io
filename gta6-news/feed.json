@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-02T13:06:24-05:00",
+  "updated": "2026-12-02T19:10:23-05:00",
   "items": [
+    {
+      "title": "Guide: Haunted Hotel walkthrough — the Marbelle Hotel and its safe code",
+      "summary": "Push Square walks through GTA VI's Silent Hill-style secret at the Marbelle Hotel on NW 8th St in Crosstown, which you enter from the back: note the safe on the ground floor, then head up to the top floor, pick up the Death of Swallow (Purple) card, and follow the door that opens on its own. On the roof a note gives the safe code, 955214 — enter it downstairs to get $354 and, more importantly, the Crowex Ambassador 'Breakfast' Luxury Watch, after which the fog clears and Leonida returns to normal.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-haunted-hotel-walkthrough",
+      "date": "2026-12-02",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: AudaCity Stunts walkthrough — Papa Audacity's seven stunt jumps",
+      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Papa Audacity, which follows Quit Your Job, Sell Your House: shortly after Trial by Tire the AudaCity team texts you five stunt locations marked in purple on the map, with two more sent afterwards. Jump through the advertising board at the Mastodon Sand Mill onto the highway, off the parking-lot roofs at St. Vitus Medical Center and Ocean Beach, off the gold structure on Dalton Island (you'll need a boat to get there), and across the river at Leonida Power and Light, then finish with jumps at the Vice City sign and off the Piker Financial Center roof, through the pink rings onto a stage. A dirt bike is provided at every location.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/guides/gta-6-audacity-stunts-papa-audacity-walkthrough",
+      "date": "2026-12-02",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: Can you save Nicole? — perfect prep for the Cartel Heist",
+      "summary": "Polygon explains that safecracker Nicole can survive Chapter 3's Cartel Heist, but only with flawless prep in four earlier missions: lose no cargo in Company Property (no police car may ram Brian's truck), practise safe-cracking in Safe Word until Nicole calls the run perfect, extract every piece of information from Monty in The Missing Link, and plant all three cell-tower charges in Hidden Charges, which starts the heist with a 10-minute-50-second timer. In the heist itself, work fast and quietly — round up the hostages, knock out guard Lex once he has disabled the alarms, clear the roof as Jason and crack the safe perfectly as Lucia — to earn 55 seconds in the vault and take the maximum $10 million, which is what keeps Nicole alive. Polygon notes the exact formula is still being worked out from its team's and the community's experience.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-nicole-can-you-save-how-to-cartel-heist-grand-theft-auto/",
+      "date": "2026-12-02",
+      "tag": "GUIDES"
+    },
     {
       "title": "Guide: Fresh Evidence puzzle solution — the mural and the hand-and-microphone toy",
       "summary": "VGC explains the puzzle near the end of Fresh Evidence, in which Jason and Dre'Quan break into a mansion: in a circular room a large golden mural hides the entrance to the surveillance room, and a game of rock, paper, scissors decides who has to open it. Check the objects displayed around the mural and match the icon on the bottom of each one to the pattern in the wall — the next icon is a hand holding a microphone, which is on the blue toy in the middle of the far-right section of the display. Pick that object up and place it into the mural's empty slot to unlock the hidden entrance, then follow Dre'Quan into the surveillance room.",
@@ -96,30 +120,6 @@
       "url": "https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough",
       "date": "2026-11-30",
       "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: The Unknown Stuntman walkthrough — Papa's Ocean Beach stunt",
-      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Papa: it starts with a flyer on the bulletin board in your Vice City apartment, which adds a marker in Ocean Beach. Fix the canister by the ramp, light the fuse on the motorcycle and watch Papa Audacity blow himself up, then give your details to the AudaCity Engineer to unlock the next mission in the questline.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-the-unknown-stuntman-papa-walkthrough",
-      "date": "2026-11-30",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: take pure or cut drugs in Dealer's Choice?",
-      "summary": "Push Square explains the Chapter 3 choice for Tyrone's job: taking the Pure Drugs is the safe pick — the deal goes smoothly and Dre'Quan sends $1,500 via BuckMe afterwards. Taking the Cut Drugs risks trouble when the buyers spot the lower quality: answering 'Take it or leave it' leads to a shootout and a police chase, while 'My bad, half price?' settles it without bloodshed. The choice does not change the story in any meaningful way.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-take-cut-or-pure-drugs-in-dealers-choice",
-      "date": "2026-11-30",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA VI's second patch is its biggest yet: update 1.003.000 brings 100+ fixes",
-      "summary": "GameRant reports Rockstar released GTA VI version 1.003.000 (Title Update 930.087.001) on Nov. 30 for PS5 and Xbox Series X/S, rolling out over the course of the day at 1.178 GB on PS5 and 2.34 GB on Xbox — a far larger patch than Nov. 23's 1.002.002. Rockstar's notes fix a significant number of story-progress blockers across all chapters, stuck optional missions, the Chapter 3 'Missing Tourists' bug that stopped players switching between Jason and Lucia, crashes and black screens, stuck weather and a Chapter 2 bug that stopped time progressing, incorrect 'unable to autosave' warnings, and the Xbox issue that produced an incorrect framerate after resuming — plus fixes across partner and NPC behaviour, police and the Wanted system, stores and clothing, graphics, vehicle physics and the UI. Rockstar still has not commented on a PC or online release.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
-      "date": "2026-11-30",
-      "tag": "NEWS"
     }
   ]
 }
