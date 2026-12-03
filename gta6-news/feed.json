@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-03T01:07:53-05:00",
+  "updated": "2026-12-03T07:06:06-05:00",
   "items": [
+    {
+      "title": "FitGirl repack shrinks the unofficial GTA VI PC build to 147.4 GB",
+      "summary": "Notebookcheck reports piracy group FitGirl has released a lossless repack that compresses the leaked GTA VI build of more than 200 GB down to 147.4 GB and bundles the Windows-based Americas Launcher, which runs on the Xbox build leaked by Cyberleek, making the unofficial PC ports easier to get hold of. The repack brings no performance gain: frame rates still often sit below 30 fps and visual artifacts are common. It lands days after Take-Two's December 1 DMCA sweep removed about 7,800 GitHub repositories hosting unofficial port projects.",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
     {
       "title": "GTA VI almost had three protagonists — Jason and Lucia as a couple was the 'a-ha moment'",
       "summary": "GamesRadar+ reports Rockstar North co-studio head Rob Nelson told Slant Magazine that the team first thought of doing three protagonists again, living connected but separate lives, then weighed going back to a single protagonist, before landing on a couple — Jason and Lucia. Nelson calls that the a-ha moment: it gave the team an angle it could make believable, and raised the question of whether a love story could work in Grand Theft Auto.",
@@ -110,14 +118,6 @@
       "summary": "Push Square explains this Chapter 3 Strangers & Freaks mission in La Perle, which only the character who finished The Unknown Stuntman can take after a text invite from the AudaCity crew: speak to the AudaCity Engineer and pass three tests — race to the points across the parking lot while avoiding the pink and black boxes, rack up air time off the ramps on the parking lot roof, then take a leap of faith off the roof into the water and swim back to finish.",
       "source": "Push Square",
       "url": "https://www.pushsquare.com/guides/gta-6-trial-by-tire-papa-audacity-meet-the-audacity-engineer-walkthrough",
-      "date": "2026-12-01",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: The Final Flush walkthrough — Dr. Merle and Meet at Frank's Waffles",
-      "summary": "Push Square walks through this any-chapter Strangers & Freaks mission for Dr. Merle: scan a 'Stop! Don't Flush' poster (a guaranteed one sits by a bathroom east of Watson Bay), reply 'TRUTH' to the text, then meet at Frank's Waffles in Tequesta and follow Dr. Merle's shouted directions by van to a sewage plant. Sneak inside, work the console to open the floor and take the flush yourself — the reward is a permanent increase to your max stamina.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-the-final-flush-dr-merle-meet-at-franks-waffles-walkthrough",
       "date": "2026-12-01",
       "tag": "GUIDES"
     }
