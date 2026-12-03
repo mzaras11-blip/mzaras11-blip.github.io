@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-03T07:06:06-05:00",
+  "updated": "2026-12-03T13:06:33-05:00",
   "items": [
+    {
+      "title": "Guide: Can you save Yago? — the street racer's fate is sealed",
+      "summary": "Polygon explains Yago cannot be saved in his final mission, Brother to Brother: after a cocaine deal goes wrong and a police chase flips his car, every rescue option Jason is offered fails, and Yago dies revealing he was an undercover cop who had fallen for Jason.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
+      "date": "2026-12-03",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GTA VI's biggest secret was hiding in a pre-launch screenshot — Lucia's Tomás necklace",
+      "summary": "Kotaku reports fans re-checking pre-release screenshots have spotted that the necklace Lucia wears spells out Tomás, the name of her and Jason's son — a major story reveal Rockstar kept hidden until launch even though the clue sat in official artwork months earlier, on a necklace Jason can buy for her before she leaves prison.",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/grand-theft-auto-6-gta-6-tomas-reveal-baby-child-necklace-2001003301",
+      "date": "2026-12-03",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Unofficial GTA VI PC port project shuts down after founder's alleged arrest over an AI exploit",
+      "summary": "Dexerto reports Leonida Legacy founder Orkan announced the unofficial port is ending, saying he faces a claim of over $600,000 after using an exploit that gave effectively unlimited Claude AI tokens; the team later claimed he had been arrested, though neither Anthropic nor the police have confirmed the arrest or the damages claim.",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "date": "2026-12-03",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Guide: Nova Auto Junkyard safe code — 7777, plus the compound's other valuables",
+      "summary": "VGC points players to the safe inside the garage office at the M7-run Nova Auto Junkyard in Hamlet, Mariana County: the code is 7777, written on the wall behind the safe and echoed on the nearby lowrider's plate, and the same raid can net the unique Marabunta Grande KZ-59 rifle and the Albany Teniente Manana itself.",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
+      "date": "2026-12-03",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GTA VI's licensed soundtrack reportedly cost $11–16 million",
+      "summary": "Push Square cites an exclusive The Ankler report, based on a licensing rate card, estimating Rockstar spent between $11 million and $16 million licensing songs for GTA VI's radio stations — a figure that excludes Justice's score fees and the cost of GTA VI: The Album.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license",
+      "date": "2026-12-03",
+      "tag": "NEWS"
+    },
+    {
+      "title": "PETA protests Miami's real-life Burger Shot pop-up in character as Dodos Rising",
+      "summary": "GameSpot reports PETA showed up at Rockstar and Skinny Louie's official Burger Shot pop-up in Miami posing as GTA VI's in-game eco-activists Dodos Rising, wearing red Dodo tees and carrying 'Cows Don't Respawn' signs against factory farming, and joked it was shuttering the group's Vice City chapter over the mayhem players cause in its missions.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/",
+      "date": "2026-12-02",
+      "tag": "NEWS"
+    },
     {
       "title": "FitGirl repack shrinks the unofficial GTA VI PC build to 147.4 GB",
       "summary": "Notebookcheck reports piracy group FitGirl has released a lossless repack that compresses the leaked GTA VI build of more than 200 GB down to 147.4 GB and bundles the Windows-based Americas Launcher, which runs on the Xbox build leaked by Cyberleek, making the unofficial PC ports easier to get hold of. The repack brings no performance gain: frame rates still often sit below 30 fps and visual artifacts are common. It lands days after Take-Two's December 1 DMCA sweep removed about 7,800 GitHub repositories hosting unofficial port projects.",
@@ -72,54 +120,6 @@
       "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
       "date": "2026-12-02",
       "tag": "NEWS"
-    },
-    {
-      "title": "Digital Foundry finds no GTA VI graphics downgrade after the first patch",
-      "summary": "Push Square reports Digital Foundry tested GTA VI's launch build against its first post-launch patch on PS5 Pro, PS5 and Xbox Series X and found no graphical downgrade: shadows, ray-traced global illumination, image quality, textures, crowd density and performance were all unchanged. Digital Foundry puts the screenshots that sparked the claims down to the patch's weather fix — more varied, cloudier weather changes how the lighting looks — and notes that reloading a save can produce different weather even on the same game version.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
-      "date": "2026-12-02",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Guide: Bumper to Bumper walkthrough — Yago's street-racing mentorship",
-      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Yago, which Jason alone can start in Little Cuba a couple of in-game days after finishing Join a Street Race: talk to the clerk at Yago's restaurant to bring him out, take the car round the back to the mod shop and fit the Custom Street Racing Build plus the Nitrous Boost under Performance, then compete in the race that night, escape the police afterwards and drive back to the meetup in the Decor District to finish — the reward is $500.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-bumper-to-bumper-yago-mentor-yago-walkthrough",
-      "date": "2026-12-01",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "A player has finished GTA VI's story without a single recorded kill",
-      "summary": "Polygon reports player Gabriel Harry has completed what appears to be the first fully nonlethal playthrough of GTA VI, finishing the story in about 45 hours with zero kills recorded in his stats. The Hitman fan relied on the game's built-in nonlethal systems — Focus highlighting yellow nonlethal target areas and white, yellow and red hit markers — plus disciplined saving and reloading, and found that scripted cutscene deaths don't count against the player, though a knocked-out enemy can still die, for example by drowning.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
-      "date": "2026-12-01",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Guide: Quit Your Job, Sell Your House walkthrough — Papa Audacity's helicopter stunt",
-      "summary": "Push Square walks through this Chapter 3 Strangers & Freaks mission for Papa Audacity, which follows Trial by Tire and needs both Jason and Lucia: invite the other character on the way to the Peacock Bay marker, ride the lift to the roof, then steal a helicopter and fly to the stadium, climbing through the pink ring if the cutscene doesn't trigger. Jump out, glide down and open your parachute when prompted to land on the tennis court, then carry the injured Papa to a truck and drive him to the medical centre while escaping the police.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-quit-your-job-sell-your-house-papa-audacity-help-papa-audacity-walkthrough",
-      "date": "2026-12-01",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: Key Cloner explained — how to steal the best cars",
-      "summary": "Push Square explains the Key Cloner, a phone app for Jason and Lucia that you unlock in Chapter 3 when car dealer Randy first sends you to steal the Granforma Zorrusso: it clones a digital key so you can take high-end keyless cars — hold Up and scan with R1 to see whether a car needs it. Most of those cars also carry trackers: a standard tracker blocks you modifying the car until you register it, while an advanced tracker signals the police unless you keep your speed up, and the only way to remove a tracker is to register the vehicle with Randy or at a Pay 'N' Spray.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-key-cloner-explained-and-how-to-steal-the-best-cars",
-      "date": "2026-12-01",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: Trial by Tire walkthrough — Papa Audacity's AudaCity tryout",
-      "summary": "Push Square explains this Chapter 3 Strangers & Freaks mission in La Perle, which only the character who finished The Unknown Stuntman can take after a text invite from the AudaCity crew: speak to the AudaCity Engineer and pass three tests — race to the points across the parking lot while avoiding the pink and black boxes, rack up air time off the ramps on the parking lot roof, then take a leap of faith off the roof into the water and swim back to finish.",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/guides/gta-6-trial-by-tire-papa-audacity-meet-the-audacity-engineer-walkthrough",
-      "date": "2026-12-01",
-      "tag": "GUIDES"
     }
   ]
 }
