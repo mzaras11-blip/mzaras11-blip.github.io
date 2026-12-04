@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T19:08:04-05:00",
+  "updated": "2026-12-04T01:04:59-05:00",
   "items": [
+    {
+      "title": "Sensor Tower estimates GTA VI at 55 million copies and $4.81 billion in spending through November 30",
+      "summary": "A Forbes report on Sensor Tower data estimates GTA VI sold about 55 million copies and generated $4.81 billion in consumer spending through November 30, preorders included — a third-party estimate, not a Take-Two figure, that sits just under Alinea Analytics' roughly 57 million estimate and implies an average of about 35.8 million daily players across PlayStation and Xbox in the game's first 11 days.",
+      "source": "Stupid Dope (via Forbes / Sensor Tower)",
+      "url": "https://stupiddope.com/2026/12/gta-vi-sales-hit-an-estimated-55-million-copies-sensor-tower-puts-spending-at-4-81-billion/",
+      "date": "2026-12-03",
+      "tag": "NEWS"
+    },
+    {
+      "title": "GTA VI advances to the Players' Voice top 10 at The Game Awards — Round 2 voting is open",
+      "summary": "Push Square reports the 10 games through to Round 2 of The Game Awards' Players' Voice award — the one category decided entirely by fans — have been confirmed, with GTA VI making the cut alongside 007 First Light, Control Resonant, Crimson Desert, Genshin Impact, Phantom Blade Zero, Pragmata, Resident Evil Requiem, Zelda: Ocarina of Time and Wuthering Waves. Round 2 voters pick 5 of the 10, and the winner is announced at the December 10 ceremony.",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/here-are-the-8-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
+      "date": "2026-12-03",
+      "tag": "NEWS"
+    },
     {
       "title": "Guide: How to get the good ending — max your stats, then shoot Mendez and swim for it",
       "summary": "Polygon says the best ending takes prep before Chapter 5's point of no return: raise Jason and Lucia's relationship to the top Hot Together tier, save $2,000,000 in total to reach the fifth Family Savings tier, and give both characters a professional criminal profile by hitting enemies' non-lethal weak points and avoiding civilian kills — merciful co-op bank robberies raise all three at once. In the finale, shoot Mendez at the end of Protective Custody, then choose 'swim for it' in the last mission, The End of the Road.",
@@ -104,22 +120,6 @@
       "url": "https://www.polygon.com/gta-6-nicole-can-you-save-how-to-cartel-heist-grand-theft-auto/",
       "date": "2026-12-02",
       "tag": "GUIDES"
-    },
-    {
-      "title": "Guide: Fresh Evidence puzzle solution — the mural and the hand-and-microphone toy",
-      "summary": "VGC explains the puzzle near the end of Fresh Evidence, in which Jason and Dre'Quan break into a mansion: in a circular room a large golden mural hides the entrance to the surveillance room, and a game of rock, paper, scissors decides who has to open it. Check the objects displayed around the mural and match the icon on the bottom of each one to the pattern in the wall — the next icon is a hand holding a microphone, which is on the blue toy in the middle of the far-right section of the display. Pick that object up and place it into the mural's empty slot to unlock the hidden entrance, then follow Dre'Quan into the surveillance room.",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
-      "date": "2026-12-02",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA VI is 2026's best-selling physical game in the US — despite being a code in a box",
-      "summary": "GameSpot reports Circana senior director Mat Piscatella posted on December 2 that, after its first week on the market, GTA VI is the biggest physical launch in the US in both units and dollars since 2023's The Legend of Zelda: Tears of the Kingdom, making it the best-selling physical game of 2026 so far. The boxed edition contains no disc at all — just a plastic box with a download code on a piece of paper — and GameSpot notes the sales achievement came despite protests over that format, which Take-Two CEO Strauss Zelnick has said the company is open-minded about.",
-      "source": "GameSpot",
-      "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
-      "date": "2026-12-02",
-      "tag": "NEWS"
     }
   ]
 }
