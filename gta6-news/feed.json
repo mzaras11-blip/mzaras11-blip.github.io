@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T13:06:33-05:00",
+  "updated": "2026-12-03T19:08:04-05:00",
   "items": [
+    {
+      "title": "Guide: How to get the good ending — max your stats, then shoot Mendez and swim for it",
+      "summary": "Polygon says the best ending takes prep before Chapter 5's point of no return: raise Jason and Lucia's relationship to the top Hot Together tier, save $2,000,000 in total to reach the fifth Family Savings tier, and give both characters a professional criminal profile by hitting enemies' non-lethal weak points and avoiding civilian kills — merciful co-op bank robberies raise all three at once. In the finale, shoot Mendez at the end of Protective Custody, then choose 'swim for it' in the last mission, The End of the Road.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-good-ending-best-happy-how-to-get-requirements/",
+      "date": "2026-12-03",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Rockstar Store adds new GTA VI collection gear — varsity jacket, dartboard set and Manatees pro shop",
+      "summary": "Rockstar's December 3 Newswire post details new additions to the official Grand Theft Auto VI Collection at the Rockstar Store, headlined by the Golden Bear varsity jacket and a Winmau dartboard set, alongside Vice City Manatees pro-shop gear, the I Heart VC collection and the Baddie Tee. Physical purchases come with a free double-sided Leonida map poster, and Rockstar lists December 14 order deadlines for the US and EU for delivery before December 24.",
+      "source": "Rockstar Games",
+      "url": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockstar-store",
+      "date": "2026-12-03",
+      "tag": "OFFICIAL"
+    },
     {
       "title": "Guide: Can you save Yago? — the street racer's fate is sealed",
       "summary": "Polygon explains Yago cannot be saved in his final mission, Brother to Brother: after a cocaine deal goes wrong and a police chase flips his car, every rescue option Jason is offered fails, and Yago dies revealing he was an undercover cop who had fallen for Jason.",
@@ -102,22 +118,6 @@
       "summary": "GameSpot reports Circana senior director Mat Piscatella posted on December 2 that, after its first week on the market, GTA VI is the biggest physical launch in the US in both units and dollars since 2023's The Legend of Zelda: Tears of the Kingdom, making it the best-selling physical game of 2026 so far. The boxed edition contains no disc at all — just a plastic box with a download code on a piece of paper — and GameSpot notes the sales achievement came despite protests over that format, which Take-Two CEO Strauss Zelnick has said the company is open-minded about.",
       "source": "GameSpot",
       "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
-      "date": "2026-12-02",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA VI's console launch blamed for Steam's first-ever November revenue dip",
-      "summary": "TalkEsport reports Alinea Analytics estimates Steam made $1.59 billion in November 2026, down 2.7% on November 2025's $1.63 billion — the first November decline in Alinea's data. Analyst Rhys Elliott says GTA VI's console-only launch pulled a bunch of PC players who also own consoles, including many of Steam's biggest spenders, away from the store for the month. He calls the dip a blip: Steam has still grossed an estimated $19.86 billion this year, nearly matching its full 2025 total, and should more than make it up when GTA VI eventually reaches PC.",
-      "source": "TalkEsport",
-      "url": "https://www.talkesport.com/news/gaming/steam-november-2026-revenue-drop-gta-6-alinea/",
-      "date": "2026-12-02",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Take-Two's biggest GTA VI takedown yet wipes about 7,800 unofficial PC-port repos off GitHub",
-      "summary": "XDA Developers reports Take-Two has issued 11 DMCA notices that removed the unofficial GTA VI PC port VIctory and roughly 7,800 related GitHub repositories — more than double the 3,007 repositories pulled in the late-November sweep against Project Leonida. GitHub said it did not find sufficient information for a valid anti-circumvention claim but did find other valid copyright claims in the notice. Some port teams are disputing the takedowns, saying their repositories contain no proprietary Rockstar code, and many unofficial ports remain on GitHub.",
-      "source": "XDA Developers",
-      "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
       "date": "2026-12-02",
       "tag": "NEWS"
     }
