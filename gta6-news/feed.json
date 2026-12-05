@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-05T01:08:15-05:00",
+  "updated": "2026-12-05T13:05:31-05:00",
   "items": [
+    {
+      "title": "Rockstar donates never-before-seen GTA VI sketches and prototypes to France's national library",
+      "summary": "DualShockers reports Rockstar handed the Bibliothèque nationale de France a hard drive on December 3 holding a copy of GTA VI plus sketches, working versions and in-between development stages that BnF director general Philippe Lonné says have never been shown or made public before — a first partnership of its kind for the library. Researchers will be able to access the archive from early 2027 and follow the game's whole creative process, and Justice's Xavier de Rosnay was also there to hand over the French duo's soundtrack for the game.",
+      "source": "DualShockers",
+      "url": "https://www.dualshockers.com/rockstar-gives-frances-national-library-never-before-seen-gta-6-sketches-and-prototypes/",
+      "date": "2026-12-05",
+      "tag": "NEWS"
+    },
     {
       "title": "Guide: Every collectible card in Kelly County — Starlet Motel and Port Gellhorn",
       "summary": "GameSpot maps the 31 collectible cards it lists for Kelly County: five around the Starlet Motel safehouse and the roads nearby, and 26 more across Port Gellhorn, which the guide splits into south, north and west routes, giving each card's name, set and exact hiding spot. It says the area can be visited early but recommends waiting for Chapter 2, and notes the two cards inside the Delights club can be collected when it reopens midway through Chapter 3.",
@@ -112,14 +120,6 @@
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
       "date": "2026-12-03",
       "tag": "NEWS"
-    },
-    {
-      "title": "Guide: Nova Auto Junkyard safe code — 7777, plus the compound's other valuables",
-      "summary": "VGC points players to the safe inside the garage office at the M7-run Nova Auto Junkyard in Hamlet, Mariana County: the code is 7777, written on the wall behind the safe and echoed on the nearby lowrider's plate, and the same raid can net the unique Marabunta Grande KZ-59 rifle and the Albany Teniente Manana itself.",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
-      "date": "2026-12-03",
-      "tag": "GUIDES"
     }
   ]
 }
