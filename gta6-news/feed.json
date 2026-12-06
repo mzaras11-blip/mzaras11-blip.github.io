@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-05T13:05:31-05:00",
+  "updated": "2026-12-05T19:07:50-05:00",
   "items": [
+    {
+      "title": "Rockstar developers say GTA VI's quiet, slice-of-life missions were the hardest to build",
+      "summary": "Insider Gaming reports Rockstar developers told The Washington Post that GTA VI's quiet, nonviolent, slice-of-life sequences were among the hardest parts of the game to create, even though they are some of the team's favourites. Head of development Rob Nelson says he loves the big explosive missions but also the prosaic slice-of-life ones, describing the work of building those scenes up in layers to make a night feel believable, and figuring out something entertaining to do when you are not fighting your way through enemies.",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
+      "date": "2026-12-05",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Guide: The Burned Man — help him, take the bribe, then blackmail him",
+      "summary": "ScreenRant walks through the Burned Man encounter, which starts when a Sahara delivery van crashes into a sedan: pull the driver from the burning car, then accept his offer to witness his planned court case and he will pay out $12,500 for no further work. Sticking around for his phone call opens a blackmail option that raises that payout to $18,750, and answering 'Probably' when the option appears after he pays can bring another $18,750 later — refusing the bribe earns nothing, and helping him carries no risk to Jason or Lucia.",
+      "source": "ScreenRant",
+      "url": "https://screenrant.com/gta-6-accept-decline-bribe-burned-man-choice/",
+      "date": "2026-12-05",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "Guide: How to hold a wheelie for 0.25 miles — use VCIA's diagonal runway",
+      "summary": "GameRant explains the wheelie the game never teaches, for the Vehicle Challenge that asks for a quarter-mile wheelie without a break: on any motorcycle, sports bike, dirt bike, BMX or moped, accelerate with R2/RT and gently pull back on the left stick, easing off the throttle rather than holding it flat so you do not tip backwards. The best place to do it is the 1.07-mile diagonal runway at VCIA, the airport south of Vice City, which is straight, barrier-free and traffic-free; it was tested on a '72 Enduro dirt bike, and popping the rear tyre with a pistol shot can make the balance easier.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-wheelie-025-miles-challenge-vehicle-grand-theft-auto-6/",
+      "date": "2026-12-05",
+      "tag": "GUIDES"
+    },
     {
       "title": "Rockstar donates never-before-seen GTA VI sketches and prototypes to France's national library",
       "summary": "DualShockers reports Rockstar handed the Bibliothèque nationale de France a hard drive on December 3 holding a copy of GTA VI plus sketches, working versions and in-between development stages that BnF director general Philippe Lonné says have never been shown or made public before — a first partnership of its kind for the library. Researchers will be able to access the archive from early 2027 and follow the game's whole creative process, and Justice's Xavier de Rosnay was also there to hand over the French duo's soundtrack for the game.",
@@ -96,30 +120,6 @@
       "url": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockstar-store",
       "date": "2026-12-03",
       "tag": "OFFICIAL"
-    },
-    {
-      "title": "Guide: Can you save Yago? — the street racer's fate is sealed",
-      "summary": "Polygon explains Yago cannot be saved in his final mission, Brother to Brother: after a cocaine deal goes wrong and a police chase flips his car, every rescue option Jason is offered fails, and Yago dies revealing he was an undercover cop who had fallen for Jason.",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
-      "date": "2026-12-03",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA VI's biggest secret was hiding in a pre-launch screenshot — Lucia's Tomás necklace",
-      "summary": "Kotaku reports fans re-checking pre-release screenshots have spotted that the necklace Lucia wears spells out Tomás, the name of her and Jason's son — a major story reveal Rockstar kept hidden until launch even though the clue sat in official artwork months earlier, on a necklace Jason can buy for her before she leaves prison.",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/grand-theft-auto-6-gta-6-tomas-reveal-baby-child-necklace-2001003301",
-      "date": "2026-12-03",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Unofficial GTA VI PC port project shuts down after founder's alleged arrest over an AI exploit",
-      "summary": "Dexerto reports Leonida Legacy founder Orkan announced the unofficial port is ending, saying he faces a claim of over $600,000 after using an exploit that gave effectively unlimited Claude AI tokens; the team later claimed he had been arrested, though neither Anthropic nor the police have confirmed the arrest or the damages claim.",
-      "source": "Dexerto",
-      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-      "date": "2026-12-03",
-      "tag": "NEWS"
     }
   ]
 }
