@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T13:06:32-05:00",
+  "updated": "2026-12-08T19:05:21-05:00",
   "items": [
+    {
+      "title": "GTA 6 now playable on Samsung Smart TVs through Xbox Cloud Gaming — no console needed",
+      "summary": "GameSpot reports Samsung announced on December 8 that GTA 6 can now be streamed on its Smart TVs through the Xbox app in Samsung Gaming Hub, via Xbox Cloud Gaming — the first way to play the game on a TV with no console and no download. Owners of a Samsung Smart TV from 2021 or later sign into their Xbox account, connect a compatible Bluetooth controller and launch the game; you still need to own a copy of GTA 6. Players with an Xbox Game Pass Ultimate subscription can use their included cloud playtime, while others can buy playtime separately or stream on the ad-supported option, and progress carries over between the TV and Xbox consoles. Samsung recommends an internet connection of at least 20 Mbps, ideally wired Ethernet or 5 GHz Wi-Fi, and notes Microsoft's cloud service has monthly hour limits before more playtime must be bought.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+      "date": "2026-12-08",
+      "tag": "NEWS"
+    },
     {
       "title": "Guide: Protective Custody walkthrough — proceed or postpone at GTA 6's point of no return",
       "summary": "VGC walks through Protective Custody, GTA 6's penultimate mission and the point of no return for Chapter 5 and the whole game: before Abe's office you can proceed or postpone, and postponing returns you to the open world to finish other business, with a manual save advised either way. If you proceed, Giorgio separates Jason and Lucia at the penthouse — Lucia banks the cue ball off the cushions three times in a pool shot, Jason makes the hard-drive drop — before a betrayal leaves both arrested separately. Lucia escapes an ambushed police transport, Jason fights out of the precinct with Fitzroy's help and defends it, and the pair reunite at a warehouse to take on Mendez's task force. Afterwards you can shoot Mendez, which leads into the final mission, The End of the Road, or wait about a minute for his deal to appear, which leads to a separate ending that bypasses that mission.",
@@ -112,14 +120,6 @@
       "url": "https://www.cbr.com/gta-grand-theft-auto-6-emily-kinney-role/",
       "date": "2026-12-07",
       "tag": "NEWS"
-    },
-    {
-      "title": "Guide: Every combat move in GTA VI — basics, grapples, and Jason- and Lucia-only moves",
-      "summary": "GameRant lists GTA VI's melee system, which the game never teaches: on the default scheme, Square/X attacks, holding it is a heavy attack, Cross/A dodges and blocks, and holding R2/RT grapples, with a choke-out on Square/X. Advanced grapple moves include stealth takedowns, environmental slams, directional throws, a guillotine, side kicks, flying dropkicks and running tackles, kicks and clotheslines. Lucia adds kickboxing variants, arm breaks, a triangle choke and a leg sweep, while Jason adds a German suplex, forward chokehold, body slam variations and a Rock Bottom counter; the guide is marked work-in-progress.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-all-combat-moves-fighting-combos-melee-hidden/",
-      "date": "2026-12-06",
-      "tag": "GUIDES"
     }
   ]
 }
