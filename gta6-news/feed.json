@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T19:05:48-05:00",
+  "updated": "2026-12-13T01:06:21-05:00",
   "items": [
+    {
+      "title": "GTA 6 Xbox players report communication bans linked to the Chapter 2 achievement with a censored name",
+      "summary": "Notebookcheck reports that some GTA 6 players on Xbox have lost messaging, voice chat and media sharing after the achievement for finishing Chapter 2, named 'T**s Ass Drug Money', appeared in their activity feeds. Earning the achievement on its own does not seem to trigger a ban: players who were punished believe other users reported the feed post, and Notebookcheck suggests automated moderation may be flagging wording that Microsoft itself approved, even though its own rules bar profanity in achievement names. The restrictions do not stop anyone continuing the story, and while players can appeal, support cannot lift a ban without a Safety Team review, so a temporary ban may expire first. The same name appears as a bronze trophy on PS5, with no reports so far of PSN accounts being punished, though Notebookcheck also cites a player blocked from chatting for 30 days after sending an image of an in-game nudist colony.",
+      "source": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/GTA-6-Xbox-accounts-are-being-banned-for-story-achievement-with-vulgar-name.1476309.0.html",
+      "date": "2026-12-13",
+      "tag": "NEWS"
+    },
     {
       "title": "GTA 6 brought up on CNN after Milwaukee mosque shooting — commentator blames violent games, no link shown",
       "summary": "GameRant reports that GTA 6 was drawn into discussion of the December 11 shooting at the Milwaukee Islamic Dawah Center, which left two people dead including the suspected shooter, after CNN commentator David Urban suggested on NewsNight that the violence players engage in in games like GTA 6 carries over into real life. Urban first called the game GTA 7 before correcting himself, and no evidence linking GTA 6 to the shooting was presented during the broadcast, with fellow panellists pointing instead to radicalisation and racism. GameRant also notes the contrast from ten days earlier, when North Carolina's Greensboro Police Department jokingly credited players staying home with GTA 6 after it recorded drops across five crime categories in the week after launch, while acknowledging it could not say the game caused the fall.",
@@ -112,14 +120,6 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
       "date": "2026-12-09",
       "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6 wins IGN's Best Game of 2026 with 89.7% of the vote — and Best Action-Adventure too",
-      "summary": "IGN's team-voted Game Awards 2026, revealed December 9, name GTA 6 the Best Game of 2026 with 89.7% of the vote, nearly 80 percentage points ahead of The Legend of Zelda: Ocarina of Time remake in second place and Resident Evil Requiem in third. GTA 6 also won Best Action-Adventure Game with 55.6% of staff votes, ahead of Ocarina of Time (22.2%) and 007 First Light (13.9%) — two wins from the 11 game categories IGN handed out, landing the day before The Game Awards ceremony.",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/the-best-game-of-2026",
-      "date": "2026-12-09",
-      "tag": "NEWS"
     }
   ]
 }
