@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-16T19:09:48-05:00",
+  "updated": "2026-12-17T13:07:11-05:00",
   "items": [
+    {
+      "title": "China's big streaming platforms have banned GTA 6 livestreams — but 1.6 million copies have sold there anyway",
+      "summary": "GameSpot reports that Bilibili, Douyin and other major Chinese platforms imposed a blanket ban on GTA 6 livestreams on December 12, after complaints about a Taiwan flag visible on a garage wall in the game while China's flag is absent. The platforms cite a 2022 rule against streaming games without a domestic licence — GTA 6 was never approved for sale in mainland China — and Niko Partners estimates 1.6 million copies have still sold there, with players finding workarounds to keep streaming.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "date": "2026-12-17",
+      "tag": "NEWS"
+    },
+    {
+      "title": "GTA 6 players are unlocking Ultimate Edition perks in the Standard Edition",
+      "summary": "GameRant reports that Standard Edition players have found ways to claim Ultimate Edition bonuses without paying the $19.99 upgrade, including the '67 Transgressor, the '67 Grotti Cheetah and the Shitzu Squalo boat. For the Transgressor, save next to a Crosstown garage holding a car trailer and keep reloading — the trailer's car changes on each load, and GameRant tested the trick and confirmed the Transgressor eventually spawns, though it took them 16 reloads.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-ultimate-perks-unlock-trick-explained/",
+      "date": "2026-12-17",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Guide: GTA 6's cornfield ghost girl easter egg — where to go and how both encounters play out",
+      "summary": "GameRant guides players to one of GTA 6's creepiest secrets: go alone, between midnight and 4 AM, to the cornfields north of Belville, east of Ambrosia and south of Lake Leonida, and a little girl's voice starts calling for help. Track her by directional audio — she is never visible, and the first encounter always ends with 'It's too late' as the fog lifts. Come back three to four days later for a second encounter, where she says goodbye.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-cornfield-ghost-girl-location/",
+      "date": "2026-12-17",
+      "tag": "GUIDES"
+    },
     {
       "title": "GTA 6 has been beaten in under 24 hours — first verified speedrun sets the Any% record at 21:38:14",
       "summary": "IGN reports that Twitch streamer English_Ben has set GTA 6's first Any% world record, finishing the game in 21 hours, 38 minutes and 14 seconds — the first verified run under 24 hours, set just days after the speedrun leaderboards opened. Any% means reaching any ending while ignoring side quests, and at this early stage the route is mostly about playing missions as efficiently as possible: some long phone calls can be skipped by jumping out of a moving vehicle, an early Kingfisher gang encounter can be dodged by calling a taxi before it triggers, and the run takes the bleakest ending because it skips a long drive and cutscene, leaving Jason and Lucia's relationship in poor shape. The only other submitted Any% times are StefanGose at 24:44:02 and Dope_Danny21 at 29:48:04 — for comparison, GTA 5's Any% record is 5:36:54 — and IGN says there are no plans for a 100% category, since even reaching an ending takes about a day.",
@@ -96,30 +120,6 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
       "date": "2026-12-16",
       "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6 players keep slapping one Vice City hairstylist for her glasses — and the actress behind her has noticed",
-      "summary": "GameRant reports that players are repeatedly attacking the hairstylist NPC at the Clip & Fade salon in Stockyard, Vice City, because her Rectangle Specs are a sought-after accessory for Lucia that cannot be bought in outfit stores. Yenni Ann, the actress behind the character, reacted on X with thanks for the players who feel bad about it and has updated her bio to call herself the hairstylist you slap in GTA 6 for glasses, while some fans are asking Rockstar to simply sell items like these in stores.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-clip-fade-hair-stylist-glasses-explained/",
-      "date": "2026-12-15",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Guide: Where to find Randy's Zorrusso in the Hathaway Apartments parking garage in GTA 6",
-      "summary": "GameRant pinpoints the Granforma Zorrusso you need to steal for Randy in Chapter 3 to earn the Key Cloner app: jump the red locked gate into the Hathaway Apartments garage, turn left immediately, follow the path to the corner, then turn right to find the red car parked by itself, and confirm it with WAiNK. Clone its key, then drive fast to Randy's without damaging it — dawdling lets the advanced tracker ping the police, and damage cuts your pay. Dropping it off also unlocks Randy's Wish List of about 20 more cars to steal.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-find-steal-zorrusso-randy-parking-garage/",
-      "date": "2026-12-15",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6 players have found another infinite money glitch — this one in a swamp near Key Lento",
-      "summary": "GameRant reports a new infinite money glitch credited to YouTuber Schlayer: at a ruined car in the Cottonmouth Lake swamp near Key Lento, open the trunk to find three bricks of drugs, carry them to a personal van parked about 200 feet away via Scooter Bros, then run back — the bricks respawn, so you can repeat until the van is full and fence the haul. GameRant says the method is similar to a launch glitch east of Hamlet that Rockstar patched, and that this one still works after the December 8 update.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-infinite-money-glitch/",
-      "date": "2026-12-15",
-      "tag": "NEWS"
     }
   ]
 }
