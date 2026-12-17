@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T13:09:12-05:00",
+  "updated": "2026-12-16T19:09:48-05:00",
   "items": [
+    {
+      "title": "GTA 6 has been beaten in under 24 hours — first verified speedrun sets the Any% record at 21:38:14",
+      "summary": "IGN reports that Twitch streamer English_Ben has set GTA 6's first Any% world record, finishing the game in 21 hours, 38 minutes and 14 seconds — the first verified run under 24 hours, set just days after the speedrun leaderboards opened. Any% means reaching any ending while ignoring side quests, and at this early stage the route is mostly about playing missions as efficiently as possible: some long phone calls can be skipped by jumping out of a moving vehicle, an early Kingfisher gang encounter can be dodged by calling a taxi before it triggers, and the run takes the bleakest ending because it skips a long drive and cutscene, leaving Jason and Lucia's relationship in poor shape. The only other submitted Any% times are StefanGose at 24:44:02 and Dope_Danny21 at 29:48:04 — for comparison, GTA 5's Any% record is 5:36:54 — and IGN says there are no plans for a 100% category, since even reaching an ending takes about a day.",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+      "date": "2026-12-16",
+      "tag": "NEWS"
+    },
     {
       "title": "Guide: How to avoid paying tolls in GTA 6 — two ways to skip the $5 fee",
       "summary": "GameRant shares two ways to dodge the $5 highway tolls around Leonida. The first is to drive on the opposite side of the highway and slip through the 'Do Not Enter' tollgates — the game only charges you if you enter along the correct path, though you will be driving into oncoming traffic. The second is to dive out of your vehicle just before the tollbooth by double-tapping Triangle on PS5 or Y on Xbox, then climb back in once the car rolls through; GameRant warns to do it at low speed so the car does not crash or end up far down the highway.",
@@ -110,14 +118,6 @@
       "summary": "GameRant reports a new infinite money glitch credited to YouTuber Schlayer: at a ruined car in the Cottonmouth Lake swamp near Key Lento, open the trunk to find three bricks of drugs, carry them to a personal van parked about 200 feet away via Scooter Bros, then run back — the bricks respawn, so you can repeat until the van is full and fence the haul. GameRant says the method is similar to a launch glitch east of Hamlet that Rockstar patched, and that this one still works after the December 8 update.",
       "source": "GameRant",
       "url": "https://gamerant.com/gta-6-infinite-money-glitch/",
-      "date": "2026-12-15",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA 6 has at least 35 crimes the police react to — and 13 of them are new to the series",
-      "summary": "GamesRadar+ reports on YouTuber Any Austin's testing, which found at least 35 actions in GTA 6 that can draw a police response, 13 of them new to the series — including filming an officer up close, trespassing, littering and speeding, plus honking at, taunting or brake-checking a cop and parking illegally behind one. Police generally only respond when an officer sees the act or a civilian witness reports it, and witnesses take time to get through on the phone, so stopping a witness can head off a wanted level; more serious offences bring more stars, while speeding on its own usually earns a low-level stop unless you flee.",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
       "date": "2026-12-15",
       "tag": "NEWS"
     }
