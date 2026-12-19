@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T01:07:54-05:00",
+  "updated": "2026-12-19T07:07:36-05:00",
   "items": [
+    {
+      "title": "Bootleg GTA 6 PC builds now run at nearly 30fps with AI help — analysts expect little hit to official PC sales",
+      "summary": "CNBC reports that fans have got GTA 6 running on PC by adapting a leaked Xbox development build with AI coding tools, mainly Anthropic's Claude: one build ran at just under 30 frames per second — close to console performance — through Vice City driving, a robbery mission and a police shootout on a PC with an RTX 4070 Super, a Ryzen 7 7800X3D and 32GB of RAM. The work is costly and fragile: one developer logged $2,026 in Claude API charges in just over 12 hours, another burned through an employer's weekly Claude allowance until their access was switched off, and Take-Two had GitHub publish copyright takedown notices on December 15 targeting builds including LARP and Foxhound. Analysts told CNBC the bootlegs should barely dent the eventual official release — Niko Partners' Narinder Kapur expects limited mainstream uptake because of the technical steps involved, while TD Cowen's Doug Creutz expects an official PC version in 2027, calls the likely sales impact insignificant, and notes online play, which only the official game can offer, drove close to half of GTA 5's lifetime revenue. Rockstar has still announced no PC date.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "date": "2026-12-19",
+      "tag": "NEWS"
+    },
     {
       "title": "Overmono, the Welsh duo behind GTA 6's pause music, wrote more than 50 tracks for the game",
       "summary": "Overmono — south Wales brothers Tom and Ed Russell — told BBC Wales they spent three and a half years writing music for GTA 6 after an unexpected call from Rockstar just after their 2023 debut album Good Lies, creating more than 50 tracks in all. They started with love themes for Jason and Lucia and built from there, including the pause-menu song Welcome to Leonida, which they modelled on Tangerine Dream's Los Santos City Map from GTA 5 in the hope it will remind players of the first time they played GTA 6. Only five of their tracks have been released so far, on the Deluxe Edition of GTA 6: The Album.",
@@ -112,14 +120,6 @@
       "url": "https://www.gamespot.com/articles/gta-6-bunny-pajamas-lucia-freddies-bunker-stay/",
       "date": "2026-12-17",
       "tag": "GUIDES"
-    },
-    {
-      "title": "China's big streaming platforms have banned GTA 6 livestreams — but 1.6 million copies have sold there anyway",
-      "summary": "GameSpot reports that Bilibili, Douyin and other major Chinese platforms imposed a blanket ban on GTA 6 livestreams on December 12, after complaints about a Taiwan flag visible on a garage wall in the game while China's flag is absent. The platforms cite a 2022 rule against streaming games without a domestic licence — GTA 6 was never approved for sale in mainland China — and Niko Partners estimates 1.6 million copies have still sold there, with players finding workarounds to keep streaming.",
-      "source": "GameSpot",
-      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "date": "2026-12-17",
-      "tag": "NEWS"
     }
   ]
 }
