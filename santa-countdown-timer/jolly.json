@@ -53,10 +53,10 @@
   },
   {
    "source": "youtube",
-   "id": "3Ma9EIgxQr4",
+   "id": "Zm-VlnHaJCQ",
    "type": "santa",
-   "title": "London Christmas Fantasy 2026 | Epic Santa Parade, Giant Holiday Floats & Magical Snowfall 4K",
-   "channel": "Parade World"
+   "title": "Official Broadcast | 2024 Original Santa Claus Parade | Toronto, Ontario",
+   "channel": "Santa Claus Parade TO"
   },
   {
    "source": "youtube",
@@ -67,9 +67,9 @@
   },
   {
    "source": "youtube",
-   "id": "pFjdfjrtf1Q",
+   "id": "1UHmQANFtNs",
    "type": "music",
-   "title": "Pentatonix - That's Christmas to Me (Official Video)",
+   "title": "Pentatonix - 12 Days Of Christmas (Official Video)",
    "channel": "PentatonixVEVO"
   },
   {
@@ -81,17 +81,17 @@
   },
   {
    "source": "youtube",
-   "id": "YaeDa_Uempk",
+   "id": "SiCTXSwqzkw",
    "type": "movie",
-   "title": "The Christmas Chronicles | Official Trailer | Netflix",
+   "title": "That Christmas | Official Trailer | Netflix",
    "channel": "Netflix"
   },
   {
    "source": "youtube",
-   "id": "MBGM2f1K3j8",
+   "id": "5fd4zWMaL3g",
    "type": "santa",
-   "title": "Soccer star Erling Haaland dresses up as Santa to surprise kids in mall #shorts",
-   "channel": "CBS Evening News"
+   "title": "Santa Claus Christmas Parade in New York City 2026 🇺🇸 Spectacular NYC Parade | 4K",
+   "channel": "Enchanted Christmas Parade"
   },
   {
    "source": "youtube",
@@ -102,9 +102,37 @@
   },
   {
    "source": "youtube",
-   "id": "6KdLcd-sUQA",
+   "id": "pFjdfjrtf1Q",
    "type": "music",
-   "title": "Pentatonix - You're A Mean One, Mr. Grinch (Official Video)",
+   "title": "Pentatonix - That's Christmas to Me (Official Video)",
+   "channel": "PentatonixVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "YTe1-7MVTmg",
+   "type": "movie",
+   "title": "BITTER CHRISTMAS | Directed by Pedro Almodóvar | Official US Trailer (2026)",
+   "channel": "Sony Pictures Classics"
+  },
+  {
+   "source": "youtube",
+   "id": "kHAoKp59zLg",
+   "type": "santa",
+   "title": "73rd Saint John Santa Claus Parade",
+   "channel": "Saint John Newschaser"
+  },
+  {
+   "source": "youtube",
+   "id": "p2CHjlsbg5E",
+   "type": "fireplace",
+   "title": "🎄4k Christmas Jazz Mix (NO MID-ROLL ADS) – Cozy Piano Music & Snowy Holiday Café Ambience ☕",
+   "channel": "Chill Jazz Station"
+  },
+  {
+   "source": "youtube",
+   "id": "WSUFzC6_fp8",
+   "type": "music",
+   "title": "Pentatonix - Carol of the Bells (Official Video)",
    "channel": "PentatonixVEVO"
   },
   {
@@ -116,6 +144,27 @@
   },
   {
    "source": "youtube",
+   "id": "MBGM2f1K3j8",
+   "type": "santa",
+   "title": "Soccer star Erling Haaland dresses up as Santa to surprise kids in mall #shorts",
+   "channel": "CBS Evening News"
+  },
+  {
+   "source": "youtube",
+   "id": "6KdLcd-sUQA",
+   "type": "music",
+   "title": "Pentatonix - You're A Mean One, Mr. Grinch (Official Video)",
+   "channel": "PentatonixVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "YaeDa_Uempk",
+   "type": "movie",
+   "title": "The Christmas Chronicles | Official Trailer | Netflix",
+   "channel": "Netflix"
+  },
+  {
+   "source": "youtube",
    "id": "qCcn_z5EcKg",
    "type": "santa",
    "title": "NORAD prepares to track Santa Claus on Christmas Eve",
@@ -123,65 +172,16 @@
   },
   {
    "source": "youtube",
-   "id": "WSUFzC6_fp8",
-   "type": "music",
-   "title": "Pentatonix - Carol of the Bells (Official Video)",
-   "channel": "PentatonixVEVO"
-  },
-  {
-   "source": "youtube",
-   "id": "SiCTXSwqzkw",
-   "type": "movie",
-   "title": "That Christmas | Official Trailer | Netflix",
-   "channel": "Netflix"
-  },
-  {
-   "source": "youtube",
-   "id": "PkGNhUCe5fE",
-   "type": "santa",
-   "title": "NORAD Santa Tracker 11PM Update",
-   "channel": "CBS New York"
-  },
-  {
-   "source": "youtube",
-   "id": "_JTMf2cjHrw",
+   "id": "H_tYN7uwwr0",
    "type": "fireplace",
-   "title": "Michael Bublé - Christmas (Global Cities Yule Log)",
-   "channel": "Michael Bublé"
+   "title": "(NO MID-ROLL ADS) Cozy Christmas Ambience 🔥Relaxing Snow Porch & Warm Fireplace Crackle Sounds",
+   "channel": "Cozy Fall Escape"
   },
   {
    "source": "youtube",
-   "id": "1UHmQANFtNs",
+   "id": "fjA3lsHAIqE",
    "type": "music",
-   "title": "Pentatonix - 12 Days Of Christmas (Official Video)",
-   "channel": "PentatonixVEVO"
-  },
-  {
-   "source": "youtube",
-   "id": "VeqYECJ6kLg",
-   "type": "movie",
-   "title": "Christmas at the Kringles Trailer #1 (2026)",
-   "channel": "Rotten Tomatoes Trailers"
-  },
-  {
-   "source": "youtube",
-   "id": "z199Z4tdkCU",
-   "type": "santa",
-   "title": "Burl Ives \"Santa Claus Is Coming To Town\" (Official Visualizer)",
-   "channel": "Christmas Music"
-  },
-  {
-   "source": "youtube",
-   "id": "B2RxbssK5OQ",
-   "type": "fireplace",
-   "title": "Amazing Christmas Light Show 2025 with Top Christmas Songs 🎄 Christmas Lights ❄️ Christmas Ambience",
-   "channel": "Timeless Music"
-  },
-  {
-   "source": "youtube",
-   "id": "tBKCi-lDpes",
-   "type": "music",
-   "title": "Pentatonix - Christmas In Our Hearts (Official Video) ft. Lea Salonga",
+   "title": "Pentatonix - Last Christmas (Official Video) ft. HIKAKIN & SEIKIN",
    "channel": "PentatonixVEVO"
   },
   {
@@ -193,31 +193,17 @@
   },
   {
    "source": "youtube",
-   "id": "-symla6JGQA",
+   "id": "PkGNhUCe5fE",
    "type": "santa",
-   "title": "Welcome to the North Pole 🎅 | The Official Santa Channel Trailer",
-   "channel": "Santa Claus | North Pole"
+   "title": "NORAD Santa Tracker 11PM Update",
+   "channel": "CBS New York"
   },
   {
    "source": "youtube",
-   "id": "emXbfEzXn6A",
-   "type": "music",
-   "title": "Pentatonix - Where Are You, Christmas? (Official Video)",
-   "channel": "Pentatonix"
-  },
-  {
-   "source": "youtube",
-   "id": "HebbNljYRzE",
-   "type": "movie",
-   "title": "Elf | “Santa Here? I Know Him!” | 4K UHD | Warner Bros. Entertainment",
-   "channel": "Warner Bros. Entertainment"
-  },
-  {
-   "source": "youtube",
-   "id": "-2tlyusKIkE",
-   "type": "santa",
-   "title": "FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂",
-   "channel": "ClipMan"
+   "id": "iuwmrSlCvIY",
+   "type": "fireplace",
+   "title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
+   "channel": "Christmas Glow Ambience"
   },
   {
    "source": "youtube",
@@ -235,24 +221,31 @@
   },
   {
    "source": "youtube",
-   "id": "2WFUah8Koko",
+   "id": "bcmz8T454cQ",
    "type": "movie",
-   "title": "Elf | Buddy the Elf's NYC Adventure with Elvin the Warner Bros. Elf | Warner Bros. Entertainment",
-   "channel": "Warner Bros. Entertainment"
+   "title": "Elf (2003) - The Angry Elf Scene | Movieclips",
+   "channel": "Movieclips"
   },
   {
    "source": "youtube",
-   "id": "6fuqrJBRQxs",
+   "id": "dIh2xvkLHlw",
    "type": "santa",
-   "title": "Dogs are Shocked by Twerking Santa! Funny Dogs Maymo, Indie & Potpie Get Christmas Dance Party",
-   "channel": "Maymo"
+   "title": "“Gonna Catch Santa” (Official Music Video by The Fun Squad)",
+   "channel": "The Fun Squad"
   },
   {
    "source": "youtube",
-   "id": "76WFkKp8Tjs",
+   "id": "6toYzO9spWE",
+   "type": "fireplace",
+   "title": "Instrumental Christmas Music with Cracking Fireplace - Cozy Christmas Ambience",
+   "channel": "Cozy Moments"
+  },
+  {
+   "source": "youtube",
+   "id": "0u5UvnKlCTA",
    "type": "music",
-   "title": "Bruce Springsteen - Santa Claus Is Comin' To Town (Official Audio)",
-   "channel": "BruceSpringsteenVEVO"
+   "title": "Pentatonix - The First Noel (Official Video)",
+   "channel": "PentatonixVEVO"
   },
   {
    "source": "youtube",
@@ -263,38 +256,45 @@
   },
   {
    "source": "youtube",
-   "id": "epbcdeQ0Evg",
+   "id": "ZWQfsU9RVf0",
    "type": "movie",
-   "title": "Buddy Proves He's Walter's Son | Elf | Movie Clip",
+   "title": "Elf | Ultimate Collector's Edition \"Santa's Coming\" Clip | Warner Bros. Entertainment",
    "channel": "Warner Bros. Entertainment"
   },
   {
    "source": "youtube",
-   "id": "J106iex-VSE",
+   "id": "Fv6aSmI89MM",
    "type": "santa",
-   "title": "I CAUGHT SANTA CLAUS ON CAMERA! (real footage)",
-   "channel": "Kingero"
+   "title": "Dean Martin - Santa Claus Is Coming To Town (Official Visualizer)",
+   "channel": "Dean Martin"
   },
   {
    "source": "youtube",
-   "id": "-zkAnyXMijg",
-   "type": "lights",
-   "title": "2025 Synchronized Light Show – Alan Jackson “Jingle Bells” | Stunning Christmas Display in 4K",
-   "channel": "Tangled Lights Productions LLC"
+   "id": "QoRFRYES-ho",
+   "type": "fireplace",
+   "title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
+   "channel": "Christmas Glow Ambience"
   },
   {
    "source": "youtube",
-   "id": "jW9O9IGKszg",
+   "id": "gUZSzHhXfc0",
    "type": "movie",
-   "title": "Elf | Welcome To New York (Buddy's Version) | Warner Bros. Entertainment",
+   "title": "Elf: 10th Anniversary | Family Dinner | Warner Bros. Entertainment",
    "channel": "Warner Bros. Entertainment"
   },
   {
    "source": "youtube",
-   "id": "dp7zWs8fHeE",
+   "id": "ODwNGoT2bH4",
    "type": "santa",
-   "title": "The Real Santa Claus Caught on Video",
-   "channel": "oddlaunch"
+   "title": "Kids Say The Funniest Things About Christmas! 🎁",
+   "channel": "Kyoot"
+  },
+  {
+   "source": "youtube",
+   "id": "J64uyvUD-Vs",
+   "type": "fireplace",
+   "title": "Cozy Christmas Night by the Lake 🎄 NO ADS 🔥 Crackling Fire & Winter ASMR Ambience for Deep Sleep",
+   "channel": "Cozy Fall Escape"
   },
   {
    "source": "youtube",
@@ -305,30 +305,23 @@
   },
   {
    "source": "youtube",
-   "id": "fYzlgOXdocs",
+   "id": "CYSYuDZ07yk",
    "type": "santa",
-   "title": "North Pole Live 2026 🎅🏼 (Classic)",
-   "channel": "Festive Studio"
+   "title": "Trying to Catch Santa As A Kid😭",
+   "channel": "Mosiah"
   },
   {
    "source": "youtube",
-   "id": "-vZdvDjkm8w",
-   "type": "movie",
-   "title": "Elf (2003) - You Sit on a Throne of Lies Scene | Movieclips",
-   "channel": "Movieclips"
+   "id": "EOv-gV5H8M4",
+   "type": "fireplace",
+   "title": "Cozy Christmas Fireplace 24/7 🔥 Relaxing Christmas Music With Fireplace Crackling 🌲 Holiday Ambience",
+   "channel": "Christmas Glow Ambience"
   },
   {
    "source": "youtube",
-   "id": "P2VR6CxPl5Y",
-   "type": "santa",
-   "title": "I BUILT A TRAP TO CATCH SANTA *Hidden Cameras*",
-   "channel": "Jordan Matter"
-  },
-  {
-   "source": "youtube",
-   "id": "rvJY-Eo37Mc",
+   "id": "ylQnK8kE8Tw",
    "type": "lights",
-   "title": "Noel (He Is Born) Christmas Light and Firework Show - 4K",
+   "title": "Blinding Lights (The Weeknd) 2020 Christmas Light Show",
    "channel": "Tom BetGeorge"
   },
   {
@@ -340,52 +333,136 @@
   },
   {
    "source": "youtube",
-   "id": "bTOCtKa0TxQ",
+   "id": "uKhrvUhEVks",
    "type": "santa",
-   "title": "Santa Caught On Tape",
-   "channel": "TheGrandMarkE"
+   "title": "Santa Caught on Santa Cam!",
+   "channel": "This Armstrong Life"
   },
   {
    "source": "youtube",
-   "id": "SrxRRZ04274",
+   "id": "_tbwzyXwIR8",
+   "type": "fireplace",
+   "title": "Quiet Christmas Night by the Fireplace | Soft Crackling Fire & Smoldering Logs for Insomnia Relief",
+   "channel": "FIREPLACE VIBES"
+  },
+  {
+   "source": "youtube",
+   "id": "76WFkKp8Tjs",
+   "type": "music",
+   "title": "Bruce Springsteen - Santa Claus Is Comin' To Town (Official Audio)",
+   "channel": "BruceSpringsteenVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "HebbNljYRzE",
    "type": "movie",
-   "title": "Elf 4K | Not the Real Santa | Warner Bros. Rewind",
-   "channel": "Warner Bros. Rewind"
-  },
-  {
-   "source": "youtube",
-   "id": "701sBIwSR5U",
-   "type": "santa",
-   "title": "Drone catches Santa Claus delivering PRESENTS on Christmas! (Proof He’s REAL!)",
-   "channel": "Adam B"
-  },
-  {
-   "source": "youtube",
-   "id": "bX9VT4LHPnk",
-   "type": "movie",
-   "title": "Elf: Buddy’s Sing & Cheer Along | Full Movie Preview | Warner Bros. Entertainment",
+   "title": "Elf | “Santa Here? I Know Him!” | 4K UHD | Warner Bros. Entertainment",
    "channel": "Warner Bros. Entertainment"
   },
   {
    "source": "youtube",
-   "id": "aNIY1lyGLV8",
+   "id": "0vNQgEc4JcQ",
    "type": "santa",
-   "title": "WE CAUGHT SANTA BRINGING THE BEST CHRISTMAS PRESENTS! ARI AND ETHANS FAVORITE MYSTERY SUPRISE GIFTS!",
-   "channel": "HardCorllector"
+   "title": "Andrew and Lucas Catch Santa on Video 2012",
+   "channel": "uschiowner"
   },
   {
    "source": "youtube",
-   "id": "G2bx3FzgJ6o",
-   "type": "music",
-   "title": "Mariah Carey - Oh Santa! (Official Music Video) ft. Ariana Grande, Jennifer Hudson",
-   "channel": "MariahCareyVEVO"
+   "id": "DPutqe5mkO0",
+   "type": "fireplace",
+   "title": "Snowy Christmas Fireplace Ambience ⛄ Slow Piano Jazz & Crackling Fire for Cozy December Nights",
+   "channel": "Golden Hour Jazz "
   },
   {
    "source": "youtube",
-   "id": "uDQVRxRlGdQ",
+   "id": "LE4SmeLQ3QY",
+   "type": "lights",
+   "title": "A Star Wars Christmas Lightshow. The neighbors asked for \"bigger\" so we did this...",
+   "channel": "The Brown Family Christmas Light Show"
+  },
+  {
+   "source": "youtube",
+   "id": "epbcdeQ0Evg",
    "type": "movie",
-   "title": "It's A Wonderful Life | A Christmas Miracle (End Scene) | Paramount Movies",
-   "channel": "Paramount Movies"
+   "title": "Buddy Proves He's Walter's Son | Elf | Movie Clip",
+   "channel": "Warner Bros. Entertainment"
+  },
+  {
+   "source": "youtube",
+   "id": "q8BR1milZLE",
+   "type": "santa",
+   "title": "This mom wakes up her kids to see Santa Claus ❤️",
+   "channel": "Dylan Anderson"
+  },
+  {
+   "source": "youtube",
+   "id": "FKGVOJQDK9g",
+   "type": "fireplace",
+   "title": "Relaxing Christmas Music and Cozy Crackling Fireplace Ambience 24/7 for a Relaxed Christmas",
+   "channel": "Cozy Moments"
+  },
+  {
+   "source": "youtube",
+   "id": "ca3b9u8ciug",
+   "type": "lights",
+   "title": "We Start Our Christmas Show Like a Rocket Launch 🚀 | Schatz Lights 2026 4K",
+   "channel": "Tangled Lights Productions LLC"
+  },
+  {
+   "source": "youtube",
+   "id": "FylUXTdRzPE",
+   "type": "movie",
+   "title": "Elf: 10th Anniversary | Snowball Fight | Warner Bros. Entertainment",
+   "channel": "Warner Bros. Entertainment"
+  },
+  {
+   "source": "youtube",
+   "id": "ukg0W-v3AJE",
+   "type": "santa",
+   "title": "This Man is the Real Life Santa Claus #shorts",
+   "channel": "Andy Jiang"
+  },
+  {
+   "source": "youtube",
+   "id": "Vzq0--wt0oQ",
+   "type": "fireplace",
+   "title": "Best Christmas Music of All Time 🎄 Fireplace On, Christmas Playing",
+   "channel": "Coffee Shop Ambience"
+  },
+  {
+   "source": "youtube",
+   "id": "bXlDqw2BFA0",
+   "type": "lights",
+   "title": "Christmas Ping Pong - Larsens Light Show",
+   "channel": "Epic Light Shows"
+  },
+  {
+   "source": "youtube",
+   "id": "-vZdvDjkm8w",
+   "type": "movie",
+   "title": "Elf (2003) - You Sit on a Throne of Lies Scene | Movieclips",
+   "channel": "Movieclips"
+  },
+  {
+   "source": "youtube",
+   "id": "WvrO9ShJWA0",
+   "type": "fireplace",
+   "title": "Christmas Jazz & Fireplace Ambience 🎄 Crackling Logs for Deep Relaxation & Better Sleep",
+   "channel": "Fireplace & Jazz"
+  },
+  {
+   "source": "youtube",
+   "id": "YfFXNYsII6c",
+   "type": "lights",
+   "title": "A Bluey Christmas - Bingo controls an entire light show house!",
+   "channel": "Caravia Family Light Show"
+  },
+  {
+   "source": "youtube",
+   "id": "44woSCKuu5E",
+   "type": "movie",
+   "title": "Elf - All the Funniest Scenes",
+   "channel": "Movieclips"
   },
   {
    "source": "youtube",
@@ -396,9 +473,16 @@
   },
   {
    "source": "youtube",
-   "id": "rNp4aBz9Jww",
+   "id": "5Cd5-S4zUBk",
+   "type": "fireplace",
+   "title": "Cozy Christmas Ambience 🎄 Relaxing Christmas Jazz Instrumental Music & Crackling Fireplace Sounds 🔥",
+   "channel": "Smooth Jazz BGM"
+  },
+  {
+   "source": "youtube",
+   "id": "G2bx3FzgJ6o",
    "type": "music",
-   "title": "Mariah Carey - All I Want For Christmas Is You (Black & White - Official HD Video)",
+   "title": "Mariah Carey - Oh Santa! (Official Music Video) ft. Ariana Grande, Jennifer Hudson",
    "channel": "MariahCareyVEVO"
   },
   {
@@ -410,10 +494,10 @@
   },
   {
    "source": "youtube",
-   "id": "RjI3w_FGU1U",
+   "id": "mc6pk2FRhbA",
    "type": "movie",
-   "title": "National Lampoon's Christmas Vacation | Squirrel Scene | Warner Bros. Entertainment",
-   "channel": "Warner Bros. Entertainment"
+   "title": "A Christmas Story (1983) - Tongue Stuck to the Pole Scene | Movieclips",
+   "channel": "Movieclips"
   },
   {
    "source": "youtube",
@@ -424,9 +508,16 @@
   },
   {
    "source": "youtube",
-   "id": "vAOIC737e_k",
+   "id": "lh1pUP-D8-8",
+   "type": "fireplace",
+   "title": "Winter Fireplace ❄️🔥 Relaxing Christmas Jazz & Crackling Fire Sounds for a Cozy Snowy Night",
+   "channel": "Amber Fireplace Jazz"
+  },
+  {
+   "source": "youtube",
+   "id": "rNp4aBz9Jww",
    "type": "music",
-   "title": "Mariah Carey - Miss You Most (At Christmas Time) (Official Video)",
+   "title": "Mariah Carey - All I Want For Christmas Is You (Black & White - Official HD Video)",
    "channel": "MariahCareyVEVO"
   },
   {
@@ -438,10 +529,10 @@
   },
   {
    "source": "youtube",
-   "id": "2QW65Amj0vM",
+   "id": "RjI3w_FGU1U",
    "type": "movie",
-   "title": "WHITE CHRISTMAS | \"White Christmas\" Clip | Paramount Movies",
-   "channel": "Paramount Movies"
+   "title": "National Lampoon's Christmas Vacation | Squirrel Scene | Warner Bros. Entertainment",
+   "channel": "Warner Bros. Entertainment"
   },
   {
    "source": "youtube",
@@ -452,17 +543,24 @@
   },
   {
    "source": "youtube",
-   "id": "Y5zaQ_vIAHE",
+   "id": "m7DiGQ1tmwE",
+   "type": "fireplace",
+   "title": "🎄 Warm Christmas Jazz (NO MID-ROLL ADS) Peaceful Winter Fireplace Music for Focus & Calm",
+   "channel": "Chill Jazz Station"
+  },
+  {
+   "source": "youtube",
+   "id": "UUriY3wmLuY",
    "type": "music",
-   "title": "Mariah Carey - Oh Santa! (Official Music Video)",
+   "title": "Mariah Carey, John Legend - When Christmas Comes (Official Music Video)",
    "channel": "MariahCareyVEVO"
   },
   {
    "source": "youtube",
-   "id": "cfjEZ88NHBw",
+   "id": "g-q6VFX3wWI",
    "type": "movie",
-   "title": "A Christmas Story (1983) Official Trailer #1 - Family Comedy",
-   "channel": "Rotten Tomatoes Classic Trailers"
+   "title": "A Christmas Story | Flagpole Scene | Warner Bros. Entertainment",
+   "channel": "Warner Bros. Entertainment"
   },
   {
    "source": "youtube",
@@ -473,9 +571,44 @@
   },
   {
    "source": "youtube",
-   "id": "T_aiaYkcSDo",
+   "id": "HCsQqKOH3jw",
+   "type": "fireplace",
+   "title": "🎄 Warm Christmas Lodge (NO MID-ROLL ADS) Cozy Jazz & Fireplace Swing & Holiday Ambience",
+   "channel": "Chill Jazz Station"
+  },
+  {
+   "source": "youtube",
+   "id": "Y5zaQ_vIAHE",
    "type": "music",
-   "title": "Mariah Carey - All I Want for Christmas Is You (Official Unreleased Video Footage)",
+   "title": "Mariah Carey - Oh Santa! (Official Music Video)",
+   "channel": "MariahCareyVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "U5C6_AITC8I",
+   "type": "movie",
+   "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+   "channel": "Kai Cenat Live"
+  },
+  {
+   "source": "youtube",
+   "id": "uXK4rD3Jg2U",
+   "type": "santa",
+   "title": "Santa Claus is Comin' to Town | Fred Astaire | TUNE",
+   "channel": "TUNE - Musical Moments"
+  },
+  {
+   "source": "youtube",
+   "id": "AamDkcHlMlw",
+   "type": "fireplace",
+   "title": "No Ads🔥Cozy Christmas Ambience: Smooth Jazz Music, Crackling Fireplace & Snowfall for Stress Relief",
+   "channel": "Cabin Jazz Harmony"
+  },
+  {
+   "source": "youtube",
+   "id": "vAOIC737e_k",
+   "type": "music",
+   "title": "Mariah Carey - Miss You Most (At Christmas Time) (Official Video)",
    "channel": "MariahCareyVEVO"
   },
   {
@@ -487,27 +620,6 @@
   },
   {
    "source": "youtube",
-   "id": "uXK4rD3Jg2U",
-   "type": "santa",
-   "title": "Santa Claus is Comin' to Town | Fred Astaire | TUNE",
-   "channel": "TUNE - Musical Moments"
-  },
-  {
-   "source": "youtube",
-   "id": "ah-U9ECRZog",
-   "type": "music",
-   "title": "Mariah Carey - Christmas (Baby Please Come Home) (Official Audio)",
-   "channel": "MariahCareyVEVO"
-  },
-  {
-   "source": "youtube",
-   "id": "AGFqDK6CT0U",
-   "type": "movie",
-   "title": "The 12 Dates of Christmas | Official Trailer | Hulu",
-   "channel": "Hulu"
-  },
-  {
-   "source": "youtube",
    "id": "ijKRwRNpu2A",
    "type": "santa",
    "title": "Tracking Santa on Christmas Eve | TMJ4 News",
@@ -515,17 +627,24 @@
   },
   {
    "source": "youtube",
-   "id": "3ZT9_H4-hbM",
-   "type": "music",
-   "title": "Gwen Stefani - You Make It Feel Like Christmas (Official Music Video) ft. Blake Shelton",
-   "channel": "GwenStefaniVEVO"
+   "id": "7iZT81e4WL4",
+   "type": "fireplace",
+   "title": "Christmas Fireplace Jazz Music ⛄ Relaxing Piano Jazz & Crackling Fire for Cozy Winter Nights",
+   "channel": "Golden Hour Jazz "
   },
   {
    "source": "youtube",
-   "id": "JDYiyvFX79w",
+   "id": "T_aiaYkcSDo",
+   "type": "music",
+   "title": "Mariah Carey - All I Want for Christmas Is You (Official Unreleased Video Footage)",
+   "channel": "MariahCareyVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "yiWlNsvCyyo",
    "type": "movie",
-   "title": "THE HOLIDAY SPARK Trailer Official (2026)",
-   "channel": "Royale Movie Trailers"
+   "title": "CHRISTMAS WAHALA - Official Trailer | Wumi Toriola | Akeem Adeyemi | Abeni Agbon ",
+   "channel": "AKEEM ADEYEMI TV"
   },
   {
    "source": "youtube",
@@ -536,17 +655,24 @@
   },
   {
    "source": "youtube",
-   "id": "TFsZy9t-qDc",
-   "type": "music",
-   "title": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video)",
-   "channel": "BrendaLeeVEVO"
+   "id": "otosNk_EAXs",
+   "type": "fireplace",
+   "title": "❄️ Christmas by the Fireplace (NO MID-ROLL ADS) Jazz Instrumentals & Cozy Winter Ambience 🔥🎄",
+   "channel": "Cozy Christmas Jazz Lounge"
   },
   {
    "source": "youtube",
-   "id": "z3Ye3IFA7Co",
+   "id": "3tH195XLrWE",
+   "type": "music",
+   "title": "Mariah Carey, Khalid, Kirk Franklin - Fall in Love at Christmas (Official Music Video)",
+   "channel": "MariahCareyVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "fFNteX1Jefo",
    "type": "movie",
-   "title": "Home Alone (1990) - Christmas Party Scene (HD)",
-   "channel": "Mr. Marshmello"
+   "title": "This is Christmas | Official Trailer | Sky Cinema",
+   "channel": "Sky TV"
   },
   {
    "source": "youtube",
@@ -554,6 +680,13 @@
    "type": "santa",
    "title": "Official Santa Tracking Trailer | Google Santa Tracker",
    "channel": "Google Santa Tracker - Nat"
+  },
+  {
+   "source": "youtube",
+   "id": "WiALDRhYQAU",
+   "type": "fireplace",
+   "title": "Warm Fireplace and Soft Piano Music | Relaxing Holiday Ambience with Snowfall, Sleep",
+   "channel": "Cozy Fireplace Snowfall"
   },
   {
    "source": "youtube",
@@ -571,6 +704,13 @@
   },
   {
    "source": "youtube",
+   "id": "C7q45rDAXEU",
+   "type": "fireplace",
+   "title": "Snoopy's Cozy Christmas Cabin by the Fireplace 🎄 Relaxing Christmas Jazz & Winter Ambience",
+   "channel": "Cozy Snoopy Jazz"
+  },
+  {
+   "source": "youtube",
    "id": "9vu4AN2bc-M",
    "type": "music",
    "title": "Fifth Harmony - All I Want for Christmas Is You (Official Video)",
@@ -578,17 +718,31 @@
   },
   {
    "source": "youtube",
-   "id": "B07WoCmRngk",
-   "type": "music",
-   "title": "Wham! - Last Christmas (British Sign Language - Official Video)",
-   "channel": "WhamVEVO"
+   "id": "_JTMf2cjHrw",
+   "type": "fireplace",
+   "title": "Michael Bublé - Christmas (Global Cities Yule Log)",
+   "channel": "Michael Bublé"
   },
   {
    "source": "youtube",
-   "id": "a0kUO3ksqlM",
+   "id": "b9XNyeeJZ2k",
    "type": "music",
-   "title": "Pentatonix - [SING-ALONG VIDEO] 12 Days Of Christmas",
-   "channel": "PentatonixVEVO"
+   "title": "Chris Brown - This Christmas (Official HD Video)",
+   "channel": "ChrisBrownVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "TFsZy9t-qDc",
+   "type": "music",
+   "title": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video)",
+   "channel": "BrendaLeeVEVO"
+  },
+  {
+   "source": "youtube",
+   "id": "3ZT9_H4-hbM",
+   "type": "music",
+   "title": "Gwen Stefani - You Make It Feel Like Christmas (Official Music Video) ft. Blake Shelton",
+   "channel": "GwenStefaniVEVO"
   },
   {
    "source": "youtube",
