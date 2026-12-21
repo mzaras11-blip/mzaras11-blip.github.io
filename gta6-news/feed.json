@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21T07:07:20-05:00",
+  "updated": "2026-12-21T13:06:47-05:00",
   "items": [
+    {
+      "title": "Only 11% of GTA 6 players have finished the story a month after launch, trophy data shows",
+      "summary": "GameSpot reports that, a month after launch, almost 90% of GTA 6 players still have not reached the credits: according to PSNProfiles (via Dexerto), only 11% of PlayStation players have earned the trophy for completing the final mission, and TrueAchievements puts the Xbox figure at the same 11%. The drop-off comes at Chapter 3, where the game opens up with far more diversions — 65.7% of PlayStation players have finished Chapter 1 and almost 60% Chapter 2, but only 28.2% have finished Chapter 3 and 13.2% Chapter 4. At the rare end, around 2,139 players hold the Platinum trophy (a figure GameSpot notes may not be exact against the game's total sales), while 99% of players have completed the introductory Gone Fishing mission, 20% have found the hidden 'truth is out there' discovery, and only 6.6% have helped Randy acquire his collection of cars.",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
+      "date": "2026-12-21",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Ernesto actor Ed Trucco says he would love an Ernesto and Raymond DLC return — but knows of none",
+      "summary": "Insider Gaming reports the first on-record interview with Ed Trucco, the actor behind Ernesto, who betrays Raymond during the Chapter 4 mission Bricked Up — a sequence whose unexplored backstory has prompted speculation about a DLC or expansion exploring the pair. Trucco told interviewer andersonburak that he recorded his lines back in 2021 and had forgotten about the part until the game came out, and that working with Rockstar was a pleasure. Asked about a possible spin-off, he said the backstory of Ernesto and Raymond was never explained and that he would love for Ernesto to come back, but that he genuinely does not know whether one is planned — everything is secretive. No GTA 6 DLC has been announced, and Insider Gaming itself notes that fan theories about new chapters early next year rest almost entirely on conjecture.",
+      "source": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
+      "date": "2026-12-21",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Guide: Should you save Deputy Fitzroy in GTA 6's Protective Custody finale?",
+      "summary": "Polygon explains the choice in Protective Custody, the Chapter 5 finale mission: after Mendez shoots Deputy Fitzroy she is wounded but alive, and during the gunfight that follows you can save her by shooting the policemen before they enter the compound — the first two matter most — then holding the entrance beside her; let those first officers through and they will finish her off, and you cannot shoot her yourself. If she lives, Jason tends her wound, hands her a gun and is told she plans to quit the police, and she asks him to end Mendez; if she dies, Jason simply kneels beside her body and never mentions her again. Either way the choice changes only that next cutscene — it does not affect your criminal profile or the overall ending — and earlier in the mission she has to survive the escape or the objective fails.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/",
+      "date": "2026-12-21",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GTA 6 players testing the wanted system say police searches home in on where you are hiding",
+      "summary": "GameRant reports that a GTA 6 player, Reddit user minifat, has spent about a week testing the wanted system across more than 30 scenarios and argues that police search the area where the player is currently hiding rather than their last known location — in one video Jason slips unseen into a building and hides in a bathroom, only for an officer to head straight for him. Other players describe similar experiences, including officers climbing onto rooftops they never saw the player climb to. Not everyone sees it as a problem: some argue escapes would be far too easy if officers only searched the last known spot, and that the system works well enough in normal play. GameRant also notes similar behind-the-scenes observations about rubberbanding in street races, and recalls Rockstar VP of Technology David Hynd's pre-release comments to TechRadar about balancing response times, removing officers from the player's radar and sending in K9 units when players get too comfortable.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-police-searches-getaway-hard-why/",
+      "date": "2026-12-21",
+      "tag": "NEWS"
+    },
     {
       "title": "Take-Two sends cease-and-desist notices to GTA 6's Whiplash PC-port developers",
       "summary": "GameRant reports that two developers on Whiplash, a fan project building a compatibility layer to run GTA 6 on Windows 10 and 11 PCs, have stepped away from it after receiving cease-and-desist notices from publisher Take-Two, according to posts from the project's Discord server shared on X. Whiplash had already been caught in Take-Two's earlier DMCA takedown wave — which brought down the VIctory port and some 2,700 repositories in early December, with further takedowns issued between December 3 and 15 — but work had continued; ignoring a cease-and-desist could expose the developers to a lawsuit. Neither Take-Two nor Rockstar has publicly commented on the notices, and Rockstar has still announced no official PC version.",
@@ -86,38 +118,6 @@
       "summary": "GamesIndustry.biz reports follow-up research from consultancy Open World, which tracked 22,585 GTA 6 players across 30 other games from November 18 to December 8: three weeks after launch, GTA 6 still made up 55% of those players' total gaming time, even though their overall gaming hours fell 39% over the period. Rival games recovered only part of what they lost — on average they regained about a quarter of their lost players and 44% of their pre-launch hours, with the median tracked game still at just 42% of its pre-launch hours among launch-week GTA 6 players.",
       "source": "GamesIndustry.biz",
       "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-      "date": "2026-12-18",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Nexus Mods tells GTA 6's eager modding community to chill and wait for the official PC version",
-      "summary": "GameSpot reports that Nexus Mods is urging modders to sit tight for GTA 6's official PC release instead of building on the leaked Xbox Series X|S version now circulating: the site says videos and posts claiming the game already runs on PC are based on leaked console files, that Take-Two has already had some of these projects removed from GitHub, and that it will only get excited about mods made for the real PC release. GameSpot also notes the risks around the unofficial downloads — cybersecurity firms say they often bundle infostealers, trojans and backdoors aimed at browser logins, saved passwords and crypto wallets — and that the ports themselves suffer severe frame-rate bottlenecks, glitches and crashes. There is still no announced PC release date.",
-      "source": "GameSpot",
-      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "date": "2026-12-18",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA 6 sweeps the PlayStation Blog Game of the Year 2026 vote, taking nine Platinum trophies",
-      "summary": "PlayStation Blog has published the winners of its Game of the Year 2026 awards, a player vote across 19 categories with polls that opened on December 1, and GTA 6 took the Platinum Trophy in all nine categories it won: Best PS5 Game, Best Story, Best Graphical Showcase, Best Art Direction, Best Audio Design, Best Soundtrack, Best Accessibility Features and Best Use of DualSense, plus Best New Character for Lucia Caminos — with Jason Duval taking Gold in that same category, separated by only a narrow margin of votes. Rockstar's haul grows to 11 Platinums counting Studio of the Year for Rockstar Games and Best Ongoing Game for GTA Online.",
-      "source": "PlayStation Blog",
-      "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
-      "date": "2026-12-18",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Guide: GTA 6's new fastest car — where to find the Fathom FR36 and build it to 9.9 speed",
-      "summary": "VGC says a new fastest car has been found in GTA 6: the Fathom FR36, an unremarkable coupe that outruns even the Truffade Thrax once it is upgraded the right way. The only reliable spawn VGC found is at Gellhorn Raceway, south of Port Gellhorn, next to the Dragway Trial organizer — check the strip and the cars parked behind the stands from noon onwards, and if it does not appear, sleep until the next noon and try again. Register it for $3,650, then ignore its listed specialist, Vice Auto Customs, and take it to the Stockyard Speedshop instead: buying the Hot Rod Build – Elite kit there for $20,275 raises its max speed to 9.9 with 8.1 acceleration, though handling gets worse on and off road.",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
-      "date": "2026-12-18",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6 helped lift UK retail sales in November, official figures show",
-      "summary": "Retail Gazette reports that UK retail sales volumes rose 0.3% in November, beating economists' expectations of a 0.2% fall, with the Office for National Statistics saying non-food store sales rose 1.1% as retailers reported stronger demand for games and gaming consoles following new releases including GTA 6. NielsenIQ figures put UK gaming retail revenue at £142 million during the game's launch week, up 99% on the week before, with physical games software revenue surging 409% to £43 million — the biggest week for boxed games since Christmas 2018 — and GTA 6 alone accounting for £32 million of physical sales, about 74% of the market that week. Console revenue rose 38% week on week, with PS5 sales up 46% and Xbox Series sales up 75%.",
-      "source": "Retail Gazette",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/grand-theft-auto-retail-boost/",
       "date": "2026-12-18",
       "tag": "NEWS"
     }
