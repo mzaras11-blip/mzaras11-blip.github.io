@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T19:11:25-05:00",
+  "updated": "2026-12-22T07:07:16-05:00",
   "items": [
+    {
+      "title": "GTA 6 holds No. 1 in the UK chart for a fifth week",
+      "summary": "Cubed3 reports the GfK Entertainment and NielsenIQ chart for the week ending December 19, 2026, in which GTA 6 remained at No. 1 in its fifth week on sale, with 84% of its chart copies on PS5 and 16% on Xbox. The top three were unchanged, with EA Sports FC 27 at No. 2 and The Legend of Zelda: Ocarina of Time at No. 3, while GTA 5 climbed from No. 39 to No. 16.",
+      "source": "Cubed3",
+      "url": "https://www.cubed3.com/features/insights/uk-chart-analysis-grand-theft-auto-vi-still-no-1-in-the-uk",
+      "date": "2026-12-21",
+      "tag": "NEWS"
+    },
     {
       "title": "Players may have found Leonida's own Atlantis in underwater ruins off the coast",
       "summary": "GameSpot reports that players have found underwater ruins due west of the Grassrivers and north of Mile Zero Air Base, close to the lone lighthouse where the Leonida Bay label sits on the map, and have dubbed the site GTA 6's very own Atlantis. Divers investigating it report diving tanks left on the ocean floor, metal rods joined together into what look like the foundations of a structure, a detached cable suggesting an excavation project in the past, and a narrow pathway that seems to be part of a larger building whose walls have already collapsed. GameSpot connects the ruins to the hidden message in Rhythm of the Night, a song that plays only on CircoLoco Records Radio and points past the marshes to a town beneath the waves near a lighthouse miles from shore — the same lighthouse tied to the Tenebrae Lux 'Break the Fourth Wall' achievement. Whether the ruins lead anywhere, or to a more elaborate secret, is still unknown.",
@@ -110,14 +118,6 @@
       "summary": "TechRadar's Jamie Richards took his PS5 to the KEF Music Gallery in London to test GTA 6's spatial audio after playing for dozens of hours in stereo. On a buyable 5.1.2 KEF setup — an Xio soundbar, a pair of LSX II speakers and a KC62 subwoofer, $5,197 in all — turning the camera sent each sound travelling around the room, dialogue stayed clear amid engines and gunfire, he could track cashiers, guards and hostages by sound alone during a jewel-store robbery, and he heard police cars approaching before any visual cue. The neighbouring 9.14.4 room, with fourteen subwoofers and nearly $140,000 of speakers, felt even more like being inside Leonida but added little for gameplay. A JBL Quantum 950 headset ($299.99) using the PS5's Tempest 3D Audio still picked out quiet footsteps and front, rear and height cues, and cheaper routes include Sony's $99 Pulse 3D headset. GTA 6 supports native Dolby Atmos on Xbox Series X|S and Tempest-based spatial audio on PS5, and the piece closes with the console settings steps for switching both on.",
       "source": "TechRadar",
       "url": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
-      "date": "2026-12-19",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Bootleg GTA 6 PC builds now run at nearly 30fps with AI help — analysts expect little hit to official PC sales",
-      "summary": "CNBC reports that fans have got GTA 6 running on PC by adapting a leaked Xbox development build with AI coding tools, mainly Anthropic's Claude: one build ran at just under 30 frames per second — close to console performance — through Vice City driving, a robbery mission and a police shootout on a PC with an RTX 4070 Super, a Ryzen 7 7800X3D and 32GB of RAM. The work is costly and fragile: one developer logged $2,026 in Claude API charges in just over 12 hours, another burned through an employer's weekly Claude allowance until their access was switched off, and Take-Two had GitHub publish copyright takedown notices on December 15 targeting builds including LARP and Foxhound. Analysts told CNBC the bootlegs should barely dent the eventual official release — Niko Partners' Narinder Kapur expects limited mainstream uptake because of the technical steps involved, while TD Cowen's Doug Creutz expects an official PC version in 2027, calls the likely sales impact insignificant, and notes online play, which only the official game can offer, drove close to half of GTA 5's lifetime revenue. Rockstar has still announced no PC date.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "date": "2026-12-19",
       "tag": "NEWS"
     }
