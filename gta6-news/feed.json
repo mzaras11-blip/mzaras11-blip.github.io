@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T07:07:16-05:00",
+  "updated": "2026-12-22T13:06:35-05:00",
   "items": [
+    {
+      "title": "Xbox sign-in outage locks some GTA 6 players out of the game",
+      "summary": "Kotaku reports that a major Xbox Live outage on December 22 left players unable to sign in to their accounts, with Microsoft's status page listing the problem under Account & profile from 5:30 a.m. ET and warning that features requiring sign-in would not be available. Because a digital copy still needs that sign-in to check ownership, some players could not launch even single-player games, including GTA 6, unless they switched their console to offline mode. Xbox Support said its team was investigating; a 9:41 a.m. ET update said the issue was taking longer than anticipated, with gradual recovery but some players still having trouble signing in or playing online. Microsoft gave no cause and no fix time.",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157",
+      "date": "2026-12-22",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Rockstar explains why GTA 6 has no post-game after the credits",
+      "summary": "In the second part of VGC's spoiler interview, Rockstar North co-studio head Rob Nelson says the team looked at letting players keep playing after GTA 6's ending and dropped the idea because it did not work for Jason and Lucia's story, asking why the pair would still be criminals and what post-game life would look like with Tommy in the house. He cites replaying GTA 4 during development, where returning to Liberty City after the finale felt like an empty purgatory, and explains that the game instead returns players to before the final mission. Nelson also says the $2 million milestone in the family's BuckMe account is clearly signposted as what Jason needs to invest, that splitting Jason and Lucia up in Chapter 4 was intentional so players would feel missing them, and that Niko Bellic's return was not planned from the start but grew out of Giorgio's storyline.",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "date": "2026-12-22",
+      "tag": "NEWS"
+    },
     {
       "title": "GTA 6 holds No. 1 in the UK chart for a fifth week",
       "summary": "Cubed3 reports the GfK Entertainment and NielsenIQ chart for the week ending December 19, 2026, in which GTA 6 remained at No. 1 in its fifth week on sale, with 84% of its chart copies on PS5 and 16% on Xbox. The top three were unchanged, with EA Sports FC 27 at No. 2 and The Legend of Zelda: Ocarina of Time at No. 3, while GTA 5 climbed from No. 39 to No. 16.",
@@ -103,22 +119,6 @@
       "source": "Destructoid",
       "url": "https://www.destructoid.com/ken-levine-says-gta-6-is-innovative-but-says-most-studios-lack-money-to-innovate/",
       "date": "2026-12-20",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Iran bans GTA 6 sales over violence, nudity and sexual content",
-      "summary": "Iran's gaming regulator said on Saturday, December 19 that the country's Committee for Determining Instances of Criminal Content has barred websites and retailers from releasing or selling GTA 6. Reza Ahmadi, deputy director for supervision at the National Foundation for Computer Games, pointed to the game's intense and realistic violence, adult jokes and language, nudity, sexual content, unconventional relationships, drug and alcohol use and portrayals of criminal activity. The move follows similar restrictions on earlier GTA games in Iran, and reports note the ban may be hard to enforce because the game is also sold digitally through console stores — many Iranian players had already bought it after its November launch, paying around $100 a copy.",
-      "source": "BusinessToday",
-      "url": "https://www.businesstoday.com.my/2026/12/20/iran-bans-gta-vi-over-violence-nudity/",
-      "date": "2026-12-20",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA 6's spatial audio lets you hear police coming before you see them — TechRadar tests it in a $140,000 listening room",
-      "summary": "TechRadar's Jamie Richards took his PS5 to the KEF Music Gallery in London to test GTA 6's spatial audio after playing for dozens of hours in stereo. On a buyable 5.1.2 KEF setup — an Xio soundbar, a pair of LSX II speakers and a KC62 subwoofer, $5,197 in all — turning the camera sent each sound travelling around the room, dialogue stayed clear amid engines and gunfire, he could track cashiers, guards and hostages by sound alone during a jewel-store robbery, and he heard police cars approaching before any visual cue. The neighbouring 9.14.4 room, with fourteen subwoofers and nearly $140,000 of speakers, felt even more like being inside Leonida but added little for gameplay. A JBL Quantum 950 headset ($299.99) using the PS5's Tempest 3D Audio still picked out quiet footsteps and front, rear and height cues, and cheaper routes include Sony's $99 Pulse 3D headset. GTA 6 supports native Dolby Atmos on Xbox Series X|S and Tempest-based spatial audio on PS5, and the piece closes with the console settings steps for switching both on.",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
-      "date": "2026-12-19",
       "tag": "NEWS"
     }
   ]
