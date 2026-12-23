@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T13:06:35-05:00",
+  "updated": "2026-12-22T19:05:59-05:00",
   "items": [
+    {
+      "title": "Cara Delevingne has played 55 hours of GTA 6 and flies with her PS5 for work",
+      "summary": "IGN reports that model and actress Cara Delevingne told Rolling Stone she has put about 55 hours into GTA 6 since launch and is on Chapter 3, despite working pretty much every day since it came out. She said she travels with her PlayStation everywhere - she has just been given one in a travel suitcase - and flew with it to Sao Paulo and New York so she could keep playing on work trips. IGN says Rockstar approached her to host a radio station in the game and that she hosts the Non-Stop Pop channel, a role she called the biggest deal, and notes she is far from alone in still being mid-story: only about 11% of PS5 players have finished the main story a month after launch.",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
+      "date": "2026-12-22",
+      "tag": "NEWS"
+    },
     {
       "title": "Xbox sign-in outage locks some GTA 6 players out of the game",
       "summary": "Kotaku reports that a major Xbox Live outage on December 22 left players unable to sign in to their accounts, with Microsoft's status page listing the problem under Account & profile from 5:30 a.m. ET and warning that features requiring sign-in would not be available. Because a digital copy still needs that sign-in to check ownership, some players could not launch even single-player games, including GTA 6, unless they switched their console to offline mode. Xbox Support said its team was investigating; a 9:41 a.m. ET update said the issue was taking longer than anticipated, with gradual recovery but some players still having trouble signing in or playing online. Microsoft gave no cause and no fix time.",
@@ -110,14 +118,6 @@
       "summary": "GameRant reports that two developers on Whiplash, a fan project building a compatibility layer to run GTA 6 on Windows 10 and 11 PCs, have stepped away from it after receiving cease-and-desist notices from publisher Take-Two, according to posts from the project's Discord server shared on X. Whiplash had already been caught in Take-Two's earlier DMCA takedown wave — which brought down the VIctory port and some 2,700 repositories in early December, with further takedowns issued between December 3 and 15 — but work had continued; ignoring a cease-and-desist could expose the developers to a lawsuit. Neither Take-Two nor Rockstar has publicly commented on the notices, and Rockstar has still announced no official PC version.",
       "source": "GameRant",
       "url": "https://gamerant.com/gta-6-pc-port-cease-and-desist-take-two/",
-      "date": "2026-12-20",
-      "tag": "NEWS"
-    },
-    {
-      "title": "BioShock creator Ken Levine calls GTA 6 the first game that truly feels next-gen",
-      "summary": "BioShock creator Ken Levine, whose Ghost Story Games studio sits under Rockstar parent company Take-Two, told IGN in an interview published December 20 — after his game Judas debuted a new trailer at The Game Awards — that he loves how GTA 6 is pushing on immersion, calling it the first game in a while that landed as truly next-gen for him and saying it has given a spark to the whole industry of what is possible. He argued that innovating in AAA is tricky because costs are so high, that taking a huge risk is not enough on its own because a studio also has to land it, and that he is lucky to work for a company where chief executive Strauss Zelnick and president Karl Slatoff understand ambitious games take time, adding that Rockstar does something at a scale nobody else matches. The same interview covered Judas, whose new trailer gives it a 2027 release year — \"that's the plan,\" Levine said.",
-      "source": "Destructoid",
-      "url": "https://www.destructoid.com/ken-levine-says-gta-6-is-innovative-but-says-most-studios-lack-money-to-innovate/",
       "date": "2026-12-20",
       "tag": "NEWS"
     }
