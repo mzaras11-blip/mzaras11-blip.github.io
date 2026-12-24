@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T13:06:29-05:00",
+  "updated": "2026-12-23T19:10:59-05:00",
   "items": [
+    {
+      "title": "Travis Scott's 'Burn This Sh*t Down' video is out, with Lucia actress Manni L. Perez in live action",
+      "summary": "Kotaku reports that Travis Scott released the official music video for 'Burn This Shit Down' on YouTube on December 23, the song he created for GTA 6 that plays in-game and appears on the official GTA 6 album. Lucia actress Manni L. Perez stars in the video as a live-action version of her character, wearing outfits drawn from Lucia's wardrobe, including the famous gold dress and the bloody tank top from Chapter 2. Kotaku notes she tells Scott to send her a pin - a line Lucia says often to Jason in the game - fires a gun, robs a safe full of cash, and that viewers who look closely can spot people playing GTA 6 in the video. The release follows the teaser Perez posted earlier this week.",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "date": "2026-12-23",
+      "tag": "VIDEO"
+    },
+    {
+      "title": "Game developers single out GTA 6's NPCs as the game's most impressive feature",
+      "summary": "GamesRadar+ asked over a dozen game developers what impresses them most about GTA 6, and more than a handful pointed to the same thing: the NPCs who populate Leonida, praised for their variety and for how they contribute to gameplay. Writer and narrative designer Aysha U. Farah said the characters feel like actual people you meet on a city street, recalling a drunk man who catcalls Jason whenever he leaves drugs at Brian's stash house, while Bethesda veteran Nate Purkeypile said background characters elsewhere feel like filler but here feel like individuals. RuneScape QA analyst Sam Sully said the NPCs live, remember and notice everything, giving the example of a security guard challenging you for putting on a mask and hat inside a jewellery shop, and art veteran Del Walker cited physically simulated strand hair on crowds, enormous character variation, sophisticated skin shaders and ray-traced lighting maintained across the whole open world. GamesRadar+ says Rockstar established an entire studio dedicated to crafting convincing NPCs.",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable",
+      "date": "2026-12-23",
+      "tag": "NEWS"
+    },
     {
       "title": "Fable creator Peter Molyneux calls GTA 6 a once-in-a-generation title",
       "summary": "GamesRadar+ reports that Peter Molyneux, the designer behind Fable, has praised GTA 6 in a post on X, saying he was blown away by the game and calling the way its many systems sing together in a fully realised world a massive achievement. He described it as a once-in-a-generation title and said it keeps giving him moments where he stops to wonder how Rockstar pulled something off. GamesRadar+ notes Molyneux is the latest big-name developer to react with astonishment a little over a month after launch, and also quotes Naughty Dog veteran Michael Barclay, who compared experiencing GTA 6 to a nervous Victorian child seeing a Bugatti Veyron.",
@@ -104,22 +120,6 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
       "date": "2026-12-21",
       "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6's Any% speedrun record falls to 19 hours 46 minutes as its leaderboards take shape",
-      "summary": "IGN reports that, about a month after launch, GTA 6's Speedrun.com leaderboards are live with three official categories — Chapter 1, Chapter 2 and Any% — after submissions were held back until December 14 while moderators set the rules. HazelPietro holds the Any% record at 19 hours, 46 minutes and 21 seconds, while Fer_Hamid holds Chapter 1 at 2 hours 49 minutes 18 seconds and Chapter 2 at 1 hour 16 minutes 36 seconds. Lead moderator Gordo told IGN the rules cover Ultimate Edition content, Mission Skip subcategories and taxi rides, and estimated the Any% record could fall to between 16 and 18 hours within a few months — three hours had already been shed from the record while the article was being written.",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning",
-      "date": "2026-12-21",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA 6 is VGC's Game of the Year 2026",
-      "summary": "Video Games Chronicle has named GTA 6 its Game of the Year 2026, with writer Jordan Middler calling it an unfathomable technical and artistic achievement and, as he did in his review, 'the game of the generation' — a view he says more than 100 further hours of play have only reaffirmed. He praises the way the game's overlapping systems make unscripted player moments feel spontaneous, and credits Manni L. Perez and Dylan Rourke's performances as Lucia and Jason, and Rockstar's decision to build the story around their love story, as central to why it won. The feature's honorable mentions are Nintendo's The Legend of Zelda: Ocarina of Time remake and Pokémon Pokopia.",
-      "source": "VGC",
-      "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
-      "date": "2026-12-21",
-      "tag": "NEWS"
     }
   ]
 }
