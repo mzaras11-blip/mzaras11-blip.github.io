@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-29T01:06:29-05:00",
+  "updated": "2026-12-29T07:07:20-05:00",
   "items": [
+    {
+      "title": "Eurogamer's Chris Tapsell calls GTA 6's bleak, empty postgame his favourite moment of the year",
+      "summary": "In Eurogamer's year-end series on favourite moments of 2026, editor-in-chief Chris Tapsell defends the part of GTA 6 many players like least: what happens after the credits. The completion percentage rolls back from around 99 to roughly 65 and you load back in outside a lawyer's office in Vice City, in a kind of purgatory after the story's final choices. There is no traditional endgame to speak of - no infinite grind, no property to buy, no ever-larger apartments or massive garages and no respawning boss to farm - just a supervillain-style super-apartment, Giorgio's sky palace with its suddenly hollow supercars, and the rest of the world. That world feels emptier than before: tie up the named characters' side missions and many friends and acquaintances end up disappeared, disfigured or dead, the phone calls dry up, and Jason and Lucia have noticeably less to say to each other. Tapsell argues the misery is deliberate and is what makes the ending work - a consequence-free power-fantasy postgame, where the pair keep living as active criminals with everything they accumulated, would undercut a story about hope, money, power and mortality, and the wealth and freedom on offer mean little without people, purpose, risk and struggle.",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+      "date": "2026-12-29",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Demonschool dev Brandon Sheffield hopes GTA 6's Jason helps young men learn to respect women, GamesRadar+ reports",
+      "summary": "GamesRadar+ has spoken to Brandon Sheffield, creative director of Demonschool developer Necrosoft Games, about GTA 6's relationship mechanics - and about how the game opens. Chapter 1 does not start with a heist or a shootout: Jason learns Lucia will soon be leaving jail, realises his house is in poor shape, and the player can explore Key Lento, buy groceries, purchase flowers and jewelry for her, fix up the house and paint the bedroom before she returns. Sheffield says it would be a lot to ask of one game, but he hopes that side of Jason helps a generation of young men learn to respect women, pointing to a Twitch clip of a player regretting his paint colour and worrying Lucia might hate it or think him childish. In his view, even players annoyed at having to buy flowers for a girlfriend - or at playing as her - are forced to reckon with something in themselves, because they cannot bring themselves not to play GTA 6. The relationship itself stays optional: Jason and Lucia can sit at the lowest relationship level for most of the game, and some endings take those choices into account. Sheffield credits Rockstar with handling the system in a nuanced way that is woven into the fabric of the game, summing it up as: do crimes and treat women right.",
+      "source": "GamesRadar+",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women",
+      "date": "2026-12-29",
+      "tag": "NEWS"
+    },
+    {
+      "title": "GameRant shows how to scoop up a live alligator and release it on a crowded beach in GTA 6",
+      "summary": "GameRant's guide explains a stunt players have found in GTA 6: stealing a live alligator from the swamps and releasing it among beachgoers - havoc the game does not hold against you, since however many people the alligator mauls, Jason and Lucia's criminal profiles are not blamed for it. The vehicle for the job is a flatbed truck with a large ramp, most reliably found on the stretch of road between Capri and the Richardson Hunting Supplies gun store: take a RydeMe to the store, summon your own vehicle, wait by the road until one passes, then block it and steal it. Alligators spawn in the Grassrivers and Buckskin Swamp, and the area just south of Richardson Hunting Supplies is both close and well stocked; use Focus mode and look for the red glow, and pick a large adult, as smaller alligators can clip through the ramp. Reverse up to an alligator that is in the water - scare it in first if it is on the bank - then open Vehicle Settings with D-Pad Left plus Right Stick up, toggle the Trunk option to lower the ramp until it touches the ground, and back the truck in to scoop the animal up before raising the ramp again to trap it. Watch the water level while doing so: flood the engine and the truck dies where it sits. The release spot GameRant recommends is Ocean Beach, east of Vice City, because it is packed with people - lower the ramp and let the alligator do the rest.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-how-to-catch-release-alligators-beach/",
+      "date": "2026-12-29",
+      "tag": "GUIDES"
+    },
     {
       "title": "An actor who worked on GTA 6 is suing Rockstar, claiming Boobie Ike uses his likeness, GameRant reports",
       "summary": "GameRant reports, via TMZ, that actor George Anthony Richardson has filed a lawsuit against Rockstar Games over the GTA 6 character Boobie Ike. Richardson says he began working with Rockstar in June 2022, doing motion capture and voice performances for which he was paid, but claims Boobie was based on his likeness - including what he calls his identifiable facial, physical and performance characteristics - for which he was neither paid nor credited. He is suing for breach of contract and unjust enrichment. In Rockstar's own credits, Mike Forbs is the performer credited with the role of Boobie, and GameRant notes that neither Rockstar nor its parent company Take-Two Interactive had issued a public statement on the lawsuit when the report was published.",
@@ -96,30 +120,6 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans",
       "date": "2026-12-26",
       "tag": "NEWS"
-    },
-    {
-      "title": "A hidden 'Reduce Vignetting' setting has been found in GTA 6, GameRant reports",
-      "summary": "GameRant reports that a recent GTA 6 update quietly added a graphics setting that players cannot use yet. As found by Rockstar dataminer and insider Tex2, the setting is called 'Reduce Vignetting' and its in-game description says it softens camera vignetting effects applied to the screen - the darkening around the edges that has been one of the most common visual complaints since the game launched in November, and which Rockstar also used in Red Dead Redemption 2. The option is currently hidden from the settings menu, but Tex2 says Rockstar can enable it server-side whenever it is ready. Its wording suggests players would only be able to reduce the effect, not turn it off altogether, and GameRant notes it is unclear when it might be switched on, with further updates not expected until January after the holiday slowdown. Dexerto reported the same Tex2 find later on December 26, adding that Rockstar's Vice President of Dynamic Art, Michael Kane, previously told Wccftech the vignette was an artistic choice, while acknowledging the team had fixed an issue that made it stronger than intended in some circumstances.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-updates-reduce-vignette-settings-option/",
-      "date": "2026-12-26",
-      "tag": "NEWS"
-    },
-    {
-      "title": "Mallory Wu, who plays Andy, says she also body-doubled for Lucia and Jason in GTA 6",
-      "summary": "GTA BOOM reports that Mallory Wu, who plays Andy - the friend Jason visits early in GTA 6 to collect Lucia's clothes - has said her work on the game went far beyond that one role. In a podcast interview published on December 23, Wu said she also body-doubled for Lucia Caminos and Jason Duval during pickup scenes and reshoots: Rockstar ran two motion-capture stages at once, with Manni L. Perez and Dylan Rourke usually shooting on one while doubles covered the scenes that were not big acting moments for the leads, matching footsteps the crew had marked out on the floor from the first take. Wu credits a director named Mia with the idea, after noticing the two moved alike, and recalls one day spent swinging from a ball of cocaine hanging out of a helicopter with a rifle on her back. She also played a run of background characters across roughly two years of extra sessions - among them a stripper distracting a rapper, a record company executive, a guest drinking champagne on a yacht, and a woman who throws an air conditioner off an overpass - and recorded about 25 different responses for Andy in case Jason lingers too long when picking up the clothes. Wu says Rockstar hired her in 2020 and she kept the role secret for six years, through auditions held under code names and a four-hour facial-capture session in a rig of about 400 cameras.",
-      "source": "GTA BOOM",
-      "url": "https://www.gtaboom.com/mallory-wu-body-doubled-for-lucia-and-jason-in-gta-6-on-top-of-playing-andy-ee80",
-      "date": "2026-12-25",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GamesRadar+ lays out the best way to play through every GTA 6 chapter",
-      "summary": "GamesRadar+ guides editor Will Sawyer, who has finished all five chapters, sets out a chapter-by-chapter plan for GTA 6. In Chapter 1 he advises staying around the Keys to learn the systems, buying pistols with silencers for a stealthier approach, and finishing anything you care about before starting Tourist Trap, which locks you onto a fixed path into Chapter 2. Chapter 2, centred on Lucia in Port Gellhorn, is short, so he suggests exploring the north and its optional activities before moving on. Chapter 3 is the longest and the point where Vice City properly opens up, making it the best time for side content and earning: fill the family savings account first, then spend on gun and car upgrades and clothes, with The Cartel Heist closing the chapter. Chapter 4 plays differently because Jason and Lucia spend much of it apart, so he recommends pushing through its missions relatively quickly despite it containing some of the game's best, then using the breathing room after the VCIA Takedown to tie up loose ends. Before Chapter 5's finale, his best-ending checklist is a Hot Together relationship level, the maximum $2 million paid into family savings, and a Criminal Profile at Hardened or Professional.",
-      "source": "GamesRadar+",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
-      "date": "2026-12-25",
-      "tag": "GUIDES"
     }
   ]
 }
