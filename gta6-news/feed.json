@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T13:06:33-05:00",
+  "updated": "2026-12-30T19:07:44-05:00",
   "items": [
+    {
+      "title": "Polygon maps every gang hideout in GTA 6 and what each one pays out",
+      "summary": "Polygon's guide sets out every gang hideout in GTA 6 - over two dozen scattered across Leonida, most of them in Vice City but some as far afield as Bonanza and Frogswater - and what players get from each. Hideouts only appear on the map after you stumble on one or pick up a tip, from overheard conversations, nearby gunshots or locals fed up with gang activity, and they pay out in cash, rare weapons and standout vehicles. The Kingfishers hold three in southern Leonida, including Sunrise RV Park with its Akulus Revolver and two safes, while Kolt and Associates run five in Port Gellhorn, with the bowling alley, boathouse and motel the richest but also the most dangerous. San4San's northern Vice City hideouts include the lightly guarded Parlor Apartments, good for a stealthy run; M7 has only two hideouts but Polygon advises selling their loot to Tyrone rather than Dunk for higher profits; and the guide also covers PTT Youngin$ in Southside, the Guardia Brothers, whose respectable export front means innocent employees can spot you, La Polilla Negra in Watson Bay for rare watches, Final Chapter in Ambrosia - where Jason should bring Lucia along, as he has history with the gang - and roughly a dozen unaffiliated small-time hideouts.",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
+      "date": "2026-12-30",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GameRant says a YouTuber's tour shows GTA 6's Key Lento is a near twin of the real Key Largo",
+      "summary": "GameRant reports on a new video from YouTuber The Scenic Gamer touring the real Key Largo, Florida locations behind GTA 6's Chapter 1 town of Key Lento. The tour takes in a stilt house with a boat parked nearby that mirrors Jason's Chapter 1 home, and an AT&T tower that closely resembles the in-game Badger R&D radio tower, where players can find a sniper rifle at the top. The centrepiece is the Rusty Anchor, a waterfront bar in both the real town and the game and the setting for many of Chapter 1's best-known missions: the YouTuber set up an Xbox Series X running GTA 6 on a CRT TV inside the bar itself to show the near one-to-one comparison. GameRant notes the real bar has embraced its fame, with a portrait of Jason and fictional GTA brands in its decorations, and that some patrons told the YouTuber they appear in the game - and were then found as NPCs in it.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-key-lento-real-life-twin-largo-rusty-anchor/",
+      "date": "2026-12-30",
+      "tag": "NEWS"
+    },
+    {
+      "title": "GameRant maps all 10 Hot Rods standout vehicles in GTA 6 and where to find them",
+      "summary": "GameRant's guide covers GTA 6's Hot Rods, the standout vehicle category for machines with exposed engines or air intakes, flame decals or speed-oriented tuning, with special wheel kits suited to drag races: seven cars, two bikes and a plane in all. The list runs from the Declasse Broken Oak Bobcat north of Lake Leonida and the Imponte Turbo Ruiner in Key Lento to the Vapid Rocket Slamvan in Watson Bay, the Western Oxygen Zombie Bobber at Washington Beach, the Western Blood Fever Sovereign in La Perle and the Lapwing Blazing Mallard plane at Bobcat Key. Three take extra work: the Classique Rampant Stallion in Waning Sands sits in a garage whose side door is blocked by a cart that has to be pushed away; the Vapid Red Hot Hustler in Capri is part of the fumigated house mystery, so players must work through that house first and then check a hotel parking lot; and the Declasse Caliente Picador in North Mariana County is locked in a Scoop container, needing the cut-off tool and a bulldozer to shift the red containers blocking its doors.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-all-hot-rods-vehicles-locations/",
+      "date": "2026-12-30",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "GameRant explains how calling Andy back in Chapter 1 earns Lucia a missable leather jacket in GTA 6",
+      "summary": "GameRant warns that one of GTA 6's easiest items to miss permanently is Lucia's Don't Trip leather jacket, and that it hinges on a phone call in Home Sweet Home, the last mission of Chapter 1, as Jason's Key Lento home is destroyed and the pair go on the run. During her escape from the police around Key Lento, Lucia gets a call from her friend Andy and hangs up to avoid being caught; players should find cover and call Andy back as soon as they can, and she will agree to meet. The hard part is reaching Andy's car without being spotted - if Lucia is seen, Andy drives off and the chance is gone for good. Make it unseen and Andy hands over the jacket, which Lucia is seen wearing when she reaches Jason at the hospital - the same jacket shown in some of the game's promotional material. There is one more catch: the jacket is not saved automatically, so players should store it in their wardrobe before sleeping, or it can disappear permanently.",
+      "source": "GameRant",
+      "url": "https://gamerant.com/gta-6-andys-jacket-chapter-1/",
+      "date": "2026-12-30",
+      "tag": "GUIDES"
+    },
     {
       "title": "Dexerto reports a secret Gil Reynolds death in GTA 6's Safe Word mission that changes a later phone call",
       "summary": "Dexerto reports a discovery shared by YouTuber xGarbett in the Chapter 3 mission Safe Word: after Jason and Lucia rip Gil Reynolds' safe through the wall of his mansion and chain it to their pickup, the game urges them to escape, but a player who turns back onto the property can run Reynolds over while still dragging the safe behind the truck. The game never prompts the kill, and Jason even calls out asking what the holdup is. Rockstar accounted for the choice anyway: later in the mission Nicole normally argues with Gil by phone about the theft, but if he is dead she is instead speaking to his wife Cindy, learns of his death mid-call, reassures her that Gil's other assets will still bring in a good income, and ends by telling her to enjoy widowhood - a completely separate conversation recorded for a branch most players will never see.",
@@ -86,38 +118,6 @@
       "summary": "GameRant reports, via dataminer Tex2 posting on the GTA Forums, that one of GTA 6's recent updates quietly rebalanced Jason and Lucia's relationship system without any mention in the patch notes: activities the pair do together now award fewer relationship points, and the decay timer before the relationship starts slipping was cut from six in-game hours to three. The timer still pauses at a safehouse and resets when the pair check in, but after the two split up the check-in option takes about 15 real minutes to appear - the same span as the new three-hour timer - so players can lose points before they get the chance to act, and skipping time by sleeping or playing story missions can cost points as well. GameRant notes this is not Rockstar's first unlisted change, pointing to store robbery and Photo Mode tweaks that arrived with the November 30 update.",
       "source": "GameRant",
       "url": "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/",
-      "date": "2026-12-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GameRant says turning on GTA 6's vehicle notifications can save completionists hours",
-      "summary": "GameRant highlights a settings tip shared in a Reddit thread by user Queasy_Estate9775: in the UI settings, under the Progress Notifications header, set Vehicles to On, and the game will flag whenever a new vehicle is discovered, so you can tell at a glance whether a car still needs scanning. Scanning with the WAiNK app takes time, and for players trying to scan every vehicle on the way to 100 percent the notifications can save hours over a full playthrough - though checking a car's stats, such as whether it has a tracker, still requires scanning it.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-vehicle-notifications-settings-change/",
-      "date": "2026-12-29",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "GTA 6 has reportedly sold 65.4 million copies and made $5.7 billion, Wccftech reports",
-      "summary": "Wccftech reports third-party estimates from Alinea Analytics putting GTA 6 at 65.4 million copies sold and $5.7 billion in revenue since launch, after a holiday week in which it made an estimated $203.9 million from 2.5 million copies on PlayStation and Xbox between December 22 and 28 - 3.6 times the next four holiday hits combined and up 67 percent on the week before, with Boxing Day the biggest single day at $61.7 million and 751,000 copies. Alinea also estimates the game averaged 17.4 million daily players that week, almost double Fortnite's 9.2 million. These are one firm's estimates, not figures from Rockstar or Take-Two.",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
-      "date": "2026-12-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "IGN's Samuel Horti finds GTA 6 is a different game when you explore it on foot",
-      "summary": "In an IGN opinion essay, Samuel Horti describes swearing off every vehicle for several in-game days and exploring Leonida and Vice City only on foot, skipping quests and following his curiosity. He found far more enterable buildings than driving had suggested - explorable buildings show as a darker shade of blue on the map and minimap - including blocks of open houses, a hidden rooftop bar with a pool, a guarded garage hiding a drugs lab, and mansions on Catalan Island. He also found escaping police on foot through alleyways and cut-throughs easier than fleeing by car, because the initial search circle stays small, and says he never heard an NPC conversation repeat, calling the game Rockstar's funniest yet.",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-      "date": "2026-12-29",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GTA 6 has already fallen behind GTA 5 on Twitch, GameRant reports",
-      "summary": "GameRant reports that, despite its record-breaking launch, GTA 6's average Twitch viewership has already slipped behind GTA 5's: 24.6K viewers for GTA 6 against 92.4K for GTA 5 at the time of writing. GameRant says the gap is expected rather than alarming - GTA 6 is entirely single-player for now, so streamers who played it through November and early December have finished it and moved on, while GTA 5's audience is propped up by its roleplay scene, which GTA 6 cannot match until its own online and roleplay options arrive; it notes Take-Two filed a trademark for SixM, the GTA 6 version of the roleplay mode, over the holiday period.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-gta-5-twitch-viewers/",
       "date": "2026-12-29",
       "tag": "NEWS"
     }
