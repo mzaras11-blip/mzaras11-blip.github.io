@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T01:06:57-05:00",
+  "updated": "2026-12-31T07:08:04-05:00",
   "items": [
+    {
+      "title": "Eurogamer names GTA 6 its game of the year for 2026, with five developers explaining what makes it special",
+      "summary": "Eurogamer has named GTA 6 its game of the year for 2026, and asked five developers who have been playing it since the November launch what stands out to them as creators. Sam Barlow, creator of Her Story and Immortality, compares the game to a cathedral - daunting in scale, but ultimately about the art inside it - and says this entry finally resolves the old tension between GTA's chaos sandbox and its crime-film stories by making Leonida a place the characters genuinely live in. Robert Yang praises how the near-instant cuts between viewpoints and across time and place reshape the game's pacing, letting it play more like a film, along with its ordinary-looking NPCs and animation blending. Warframe creative director Rebecca Ford singles out Jason and Lucia's in-love-and-on-the-run dynamic and the freedom to shape their relationship. Silent Hill: Townfall writer-director Jon McKellan, who once worked briefly at Rockstar North, says the game's attitude and humour feel distinctly Scottish beneath its slice of American life. And narrative designer Cara Ellison reads the pair's story through the grind of modern capitalism - price gouging, taxes and nickel-and-diming - with fulfilment found in mundane shared moments like making coffee and holding hands rather than wealth.",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "date": "2026-12-31",
+      "tag": "NEWS"
+    },
+    {
+      "title": "Eurogamer's editor argues GTA 6 must not be allowed to be the last game of its kind",
+      "summary": "In a Eurogamer feature, editor-in-chief Chris Tapsell opens with a story that never made his review: deep in Chapter 4 he tailed an armoured van, followed its couriers into a bank and blasted his way to a briefly open vault, then escaped with around $100,000 - his biggest haul - only for the getaway to unravel through a five-star chase, a seaplane with one working propeller, Lucia and the cash being attacked by an alligator, and a stunt jump that ended on a bollard. He calls sequences like that 'absolute gold': the emergent, watercooler moments developers have chased for years. His wider argument is that emergence is only half of it - Rockstar also built the game to be experienced collectively, seeding Key Lento with shareable encounters, unexplained mechanics and absurdly specific details for players to discover and clip together, so the game is really about noticing: developers closely observing the real world, and players noticing what they made. He acknowledges the fired Rockstar workers, the rumoured billion-dollar cost and the case for hundreds of smaller games instead, but rejects the idea that the money bought only more fidelity. With AI-generated game footage hyped as a cheaper future, he argues games like this are not inevitable casualties: they need no billion dollars, just developers able to observe shared human experience and players who value human creators.",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "date": "2026-12-31",
+      "tag": "NEWS"
+    },
     {
       "title": "TheGamer maps where to find the Pegassi Tempesta and its Mojito and Gold Rush standouts in GTA 6",
       "summary": "TheGamer's guide covers the Pegassi Tempesta, the returning sports car on Randy's wishlist in GTA 6: it turns up in Ocean Beach, Tequesta and Gloriana Key, though spawns depend on the time of day and luck, and the writer found theirs parked outside The Blackened Grill Steakhouse in Tequesta. Parked cars need a key cloner to take quietly, and the Tempesta carries an advanced tracker, so the guide advises hunting close to Randy's shop to limit damage on the drive back. Randy pays around $16,000 for the first one, with an extra $5,000 for good condition, then only $8,415 afterwards, while registering one in your own name costs $38,750. Of the standout variants, the gold-liveried Gold Rush Tempesta waits at the Crimson Palms hotel valet in Washington Beach, the bright green Mojito Tempesta sits outside the Akio Hotel at the southern corner of the Tequesta retreat, and the police-skinned Valiant Tempesta appears at a pop-up event in Washington Beach but cannot be sold or registered.",
@@ -104,22 +120,6 @@
       "url": "https://gamerant.com/gta-6-ending-purgatory-mod/",
       "date": "2026-12-30",
       "tag": "NEWS"
-    },
-    {
-      "title": "GameRant reports players have found a hidden scam call center tucked away in Ambrosia in GTA 6",
-      "summary": "GameRant reports that players have discovered a hidden scam call center in Ambrosia, shown in a video shared by GTA VI Centre: rows of cubicles fitted with computers, phones and headsets, large collections of cellphones that resemble a bot farm, a whiteboard tallying what each worker has earned, and a wall of photographs labelled 'top targets' - almost all of them elderly people. One photo breaks the pattern: a younger person marked 'BEWARE!', which GameRant speculates could be a warning about a scambaiter. The office is completely empty of NPCs and nothing in it can be interacted with, and neither Jason nor Lucia has any comment tied to the room, even though Lucia is repeatedly harassed by scam callers on her phone throughout the game. GameRant notes the room may simply be set dressing, but it could also be something Rockstar returns to in a later expansion.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-hidden-scam-call-center/",
-      "date": "2026-12-30",
-      "tag": "NEWS"
-    },
-    {
-      "title": "GameRant builds a tougher Thrax, GTA 6's fastest car, for robbery getaways",
-      "summary": "GameRant's guide tackles the one big weakness of the Truffade Thrax, the fastest car in GTA 6: like most supercars it takes heavy engine damage after just a few crashes and struggles on gravel, which makes it a risky getaway car. The build starts at the Wasteland Off-Road mod shop in Port Gellhorn, where the Extreme Off-Road Lift Kit costs $6,000: top speed dips slightly from 9.2 to 9.0, but off-road handling rises to 6.6, nearly matching its road rating, and adding Nitrous claws back some of the lost speed and acceleration. Then, at Whisler Motorsport south of Port Gellhorn, a Roll Cage from the Interior tab costs $5,550 and adds 0.7 points to the Strength meter for noticeably better crash durability - though GameRant cautions the Thrax is still a supercar, not a tank. Registering a Thrax of your own costs $70,000, or players can steal Andrew Node's Thrax, which has no tracker, and modify it without owning it.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-best-thrax-build-robberies/",
-      "date": "2026-12-30",
-      "tag": "GUIDES"
     }
   ]
 }
