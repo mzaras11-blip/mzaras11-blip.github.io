@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T19:07:44-05:00",
+  "updated": "2026-12-31T01:06:57-05:00",
   "items": [
+    {
+      "title": "TheGamer maps where to find the Pegassi Tempesta and its Mojito and Gold Rush standouts in GTA 6",
+      "summary": "TheGamer's guide covers the Pegassi Tempesta, the returning sports car on Randy's wishlist in GTA 6: it turns up in Ocean Beach, Tequesta and Gloriana Key, though spawns depend on the time of day and luck, and the writer found theirs parked outside The Blackened Grill Steakhouse in Tequesta. Parked cars need a key cloner to take quietly, and the Tempesta carries an advanced tracker, so the guide advises hunting close to Randy's shop to limit damage on the drive back. Randy pays around $16,000 for the first one, with an extra $5,000 for good condition, then only $8,415 afterwards, while registering one in your own name costs $38,750. Of the standout variants, the gold-liveried Gold Rush Tempesta waits at the Crimson Palms hotel valet in Washington Beach, the bright green Mojito Tempesta sits outside the Akio Hotel at the southern corner of the Tequesta retreat, and the police-skinned Valiant Tempesta appears at a pop-up event in Washington Beach but cannot be sold or registered.",
+      "source": "TheGamer",
+      "url": "https://www.thegamer.com/grand-theft-auto-6-pegassi-tempesta-vehicle-location-guide/",
+      "date": "2026-12-31",
+      "tag": "GUIDES"
+    },
+    {
+      "title": "TheGamer maps where to find the Ascot Paragon and its Queen Bee standout in GTA 6",
+      "summary": "TheGamer's guide covers the Ascot Paragon, GTA 6's Bentley Continental-style luxury car and another entry on Randy's wishlist. Randy himself tips players to one that always spawns north of Belville at Chateau Cellerica, inside a large garage reached through a small door to the left of the shuttered one, though it carries an advanced tracker and the drive back to Randy's shop is a long stretch of open road; Paragons also turn up on Vespucci Island, including one parked in a driveway on the island's northwest side. Randy pays $15,050 for the first delivery, dropping to $7,810 after that, and registering one costs $31,400. Its standout variant, the Queen Bee Paragon from the Blinged Out collection, sits out on the driveway of a house shaped like a large square castle in Waning Sands, with no resistance to face, and is worth the same as the standard car to sell or register.",
+      "source": "TheGamer",
+      "url": "https://www.thegamer.com/grand-theft-auto-6-ascot-paragon-vehicle-location-guide/",
+      "date": "2026-12-30",
+      "tag": "GUIDES"
+    },
     {
       "title": "Polygon maps every gang hideout in GTA 6 and what each one pays out",
       "summary": "Polygon's guide sets out every gang hideout in GTA 6 - over two dozen scattered across Leonida, most of them in Vice City but some as far afield as Bonanza and Frogswater - and what players get from each. Hideouts only appear on the map after you stumble on one or pick up a tip, from overheard conversations, nearby gunshots or locals fed up with gang activity, and they pay out in cash, rare weapons and standout vehicles. The Kingfishers hold three in southern Leonida, including Sunrise RV Park with its Akulus Revolver and two safes, while Kolt and Associates run five in Port Gellhorn, with the bowling alley, boathouse and motel the richest but also the most dangerous. San4San's northern Vice City hideouts include the lightly guarded Parlor Apartments, good for a stealthy run; M7 has only two hideouts but Polygon advises selling their loot to Tyrone rather than Dunk for higher profits; and the guide also covers PTT Youngin$ in Southside, the Guardia Brothers, whose respectable export front means innocent employees can spot you, La Polilla Negra in Watson Bay for rare watches, Final Chapter in Ambrosia - where Jason should bring Lucia along, as he has history with the gang - and roughly a dozen unaffiliated small-time hideouts.",
@@ -104,22 +120,6 @@
       "url": "https://gamerant.com/gta-6-best-thrax-build-robberies/",
       "date": "2026-12-30",
       "tag": "GUIDES"
-    },
-    {
-      "title": "GameRant explains a hot dog trick that duplicates your stash bag for easy money in GTA 6",
-      "summary": "GameRant's guide sets out a newly found way to duplicate a money-filled stash bag, no partner required: play as Jason, head to Emerald Springs in eastern Kelly County, and buy a hot dog for each hand at the Chihuahua stand by the Sky Ride. Then climb the Sky Ride entrance ramp to a triangular gap in the wooden railing, hop in with your back to the railing, drop the stash bag and pick it back up without moving or turning around - if the bag teleports onto your back, the money has duplicated. GameRant warns that turning to grab the bag means the attempt failed and you should reposition and retry, and advises stopping after about five to seven duplications because pushing further can reset the money; it also notes the trick works more reliably as Jason than as Lucia.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-hot-dog-infinite-money-stash-bag-glitch/",
-      "date": "2026-12-29",
-      "tag": "GUIDES"
-    },
-    {
-      "title": "Rockstar quietly made Jason and Lucia's relationship harder to keep up in a recent GTA 6 update, GameRant reports",
-      "summary": "GameRant reports, via dataminer Tex2 posting on the GTA Forums, that one of GTA 6's recent updates quietly rebalanced Jason and Lucia's relationship system without any mention in the patch notes: activities the pair do together now award fewer relationship points, and the decay timer before the relationship starts slipping was cut from six in-game hours to three. The timer still pauses at a safehouse and resets when the pair check in, but after the two split up the check-in option takes about 15 real minutes to appear - the same span as the new three-hour timer - so players can lose points before they get the chance to act, and skipping time by sleeping or playing story missions can cost points as well. GameRant notes this is not Rockstar's first unlisted change, pointing to store robbery and Photo Mode tweaks that arrived with the November 30 update.",
-      "source": "GameRant",
-      "url": "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/",
-      "date": "2026-12-29",
-      "tag": "NEWS"
     }
   ]
 }
